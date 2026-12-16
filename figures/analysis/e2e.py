@@ -1,7 +1,7 @@
 """Prospective end-to-end experiment: outcome rates, task-cluster bootstrap (10,000 draws, seed 20261214), exact
 sign tests, model cost and checker confusion intervals (Fig. 6d-i, Supplementary Tables S11-S12).
 
-Inputs: raw_sources/Additional/SD2 and SD4. Outputs to 复现输出/intermediate/: e2e_boot.csv, e2e_workflows_cost.csv.
+Inputs: raw_sources/Additional/SD2 and SD4. Outputs to outputs/intermediate/: e2e_boot.csv, e2e_workflows_cost.csv.
 """
 import numpy as np, pandas as pd
 from scipy.stats import binomtest, beta

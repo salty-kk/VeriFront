@@ -16,7 +16,7 @@ from verifront.experiments.substitution import StateSpec, run_branch, arm_table
 ap = argparse.ArgumentParser()
 ap.add_argument('--states', required=True); ap.add_argument('--bench-dir', required=True)
 ap.add_argument('--annotations', required=True); ap.add_argument('--repeats', type=int, default=4)
-ap.add_argument('--out', default='实验输出/substitution')
+ap.add_argument('--out', default='outputs/substitution')
 a = ap.parse_args()
 out, bench = Path(a.out), Path(a.bench_dir)
 cfg = RunConfig()

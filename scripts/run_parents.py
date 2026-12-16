@@ -9,7 +9,7 @@ from verifront.benchmarks import sab
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--bench-dir', required=True); ap.add_argument('--parents', type=int, default=2)
-ap.add_argument('--out', default='实验输出/parents')
+ap.add_argument('--out', default='outputs/parents')
 a = ap.parse_args()
 out, bench, cfg = Path(a.out), Path(a.bench_dir), RunConfig()
 pool = ModelPool.from_env(Ledger(out / 'ledger.csv'))

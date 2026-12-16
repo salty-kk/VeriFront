@@ -19,7 +19,7 @@ from verifront.analysis.review_stats import decomposition, gamma_bootstrap
 ap = argparse.ArgumentParser()
 ap.add_argument('--nsw', help='CSV with NSW treated and controls (treat column)'); ap.add_argument('--psid'); ap.add_argument('--cps')
 ap.add_argument('--meta', help='CSV of paired original/replication effects')
-ap.add_argument('--out', default='实验输出/review')
+ap.add_argument('--out', default='outputs/review')
 a = ap.parse_args()
 out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
 pool = ModelPool.from_env(Ledger(out / 'ledger.csv'))

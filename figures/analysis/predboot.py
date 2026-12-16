@@ -1,6 +1,6 @@
 """Complete-refit task-and-run bootstrap of prediction RMSE (200 replicates, seed 20261106; Fig. 3c, Supplementary Fig. S4b).
 
-Requires raw_sources/core_count_reanalysis_2026_11_06/arm_counts.csv (step annotations). Output: 复现输出/intermediate/predboot.csv.
+Requires raw_sources/core_count_reanalysis_2026_11_06/arm_counts.csv (step annotations). Output: outputs/intermediate/predboot.csv.
 """
 import numpy as np, pandas as pd
 import sys; from pathlib import Path

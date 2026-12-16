@@ -2,7 +2,7 @@
 
 Covariance conventions include HC0 for the grouped-binomial NT09 model and HAC(12)
 for the month-major NT10 series, alongside the other task-specific estimators.
-Output: 复现输出/intermediate/reference_estimates_check.csv.
+Output: outputs/intermediate/reference_estimates_check.csv.
 """
 import sys
 from pathlib import Path

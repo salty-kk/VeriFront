@@ -2,7 +2,7 @@
 
 Inputs: figures/data/Fig6_retrospective_allocation.csv (retrospective panels a, b; values from the retrospective
 allocation analysis, whose code is not part of this package - see README) and raw_sources/Additional/SD2-SD4 (prospective
-experiment, panels c-i). Outputs: 复现输出/figures/Fig6.pdf/.png and 复现输出/源数据/Fig6.csv. Style: white
+experiment, panels c-i). Outputs: outputs/figures/Fig6.pdf/.png and outputs/source_data/Fig6.csv. Style: white
 background, closed frame, inward ticks, Arial (Liberation Sans is used as the metric-identical fallback where Arial
 is not installed); no gradients, shadows or 3D effects.
 """

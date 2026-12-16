@@ -1,6 +1,6 @@
 """Uncertainty, selection-sensitivity and heterogeneity analyses of the primary cohort (Fig. 2, Supplementary Fig. S2).
 
-Outputs to 复现输出/intermediate/: boot_fig2.csv, conc_sens.csv, loto_fig2.csv.
+Outputs to outputs/intermediate/: boot_fig2.csv, conc_sens.csv, loto_fig2.csv.
 """
 import numpy as np, pandas as pd
 from scipy.stats import spearmanr

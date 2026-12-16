@@ -1,4 +1,4 @@
-"""Compare regenerated Source Data (复现输出/源数据/) with the submitted copies (plotting/).
+"""Compare regenerated Source Data (outputs/source_data/) with the submitted copies (plotting/).
 
 Rows are matched in order; numeric columns are compared with a relative tolerance and text columns exactly.
 Exit status is non-zero if any regenerated file differs.

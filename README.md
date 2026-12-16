@@ -63,7 +63,7 @@ python scripts/verify_against_manuscript.py
 python tests/test_pipeline.py
 ```
 
-The reference-estimate check writes a comparison table to `复现输出/intermediate/`.
+The reference-estimate check writes a comparison table to `outputs/intermediate/`.
 The manuscript verification also checks the supplied figure Source Data and the task-level
 reference estimates. The pipeline tests use scripted model responses and make no API calls.
 
@@ -75,7 +75,7 @@ repository. Model API use may incur provider charges.
 
 ## Outputs
 
-Generated figures and intermediate tables are written under `复现输出/` by default. Set the
+Generated figures and intermediate tables are written under `outputs/` by default. Set the
 `VERIFRONT_OUT` environment variable to use a different output directory. Submitted Source Data
 files in `plotting/` are treated as inputs and are not overwritten by figure-generation scripts.
 

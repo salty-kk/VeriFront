@@ -3,7 +3,7 @@
 Input data are kept in the manuscript project layout: Source Data in plotting/,
 Supplementary Data in raw_sources/Additional/, task datasets in its task/
 subdirectory, and archived raw records in raw_sources/. Generated outputs are
-written separately under 复现输出/ (override with VERIFRONT_OUT).
+written separately under outputs/ (override with VERIFRONT_OUT).
 """
 import os
 from pathlib import Path
@@ -16,9 +16,9 @@ TASK_DATA = SD / 'task'                 # 12 held-out task datasets
 SRC = ROOT / 'plotting'                 # submitted Source Data CSVs
 ARM_COUNTS = RAW / 'core_count_reanalysis_2026_11_06' / 'arm_counts.csv'
 
-OUT = Path(os.environ.get('VERIFRONT_OUT', ROOT / '复现输出'))
+OUT = Path(os.environ.get('VERIFRONT_OUT', ROOT / 'outputs'))
 OUT_FIG = OUT / 'figures'
-OUT_SRC = OUT / '源数据'
+OUT_SRC = OUT / 'source_data'
 OUT_TAB = OUT / 'intermediate'
 
 for _p in (OUT_FIG, OUT_SRC, OUT_TAB):
