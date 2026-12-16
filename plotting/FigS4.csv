@@ -1,0 +1,25 @@
+﻿figure,panel,label,series,x,value,lower,upper,n,unit,status,note
+FigS4,a,Zero effect,task held out,,24.34,,,,RMSE pp,computed,
+FigS4,a,Zero effect,repository held out,,24.34,,,,RMSE pp,computed,
+FigS4,a,Substitute mean,task held out,,25.08,,,,RMSE pp,computed,
+FigS4,a,Substitute mean,repository held out,,25.89,,,,RMSE pp,computed,
+FigS4,a,Decision-time,task held out,,25.54,,,,RMSE pp,computed,
+FigS4,a,Decision-time,repository held out,,26.55,,,,RMSE pp,computed,
+FigS4,a,Stage,task held out,,25.71,,,,RMSE pp,computed,
+FigS4,a,Stage,repository held out,,26.64,,,,RMSE pp,computed,
+FigS4,a,Additive,task held out,,25.84,,,,RMSE pp,computed,
+FigS4,a,Additive,repository held out,,26.87,,,,RMSE pp,computed,
+FigS4,a,Interaction,task held out,,27.19,,,,RMSE pp,computed,
+FigS4,a,Interaction,repository held out,,27.28,,,,RMSE pp,computed,
+FigS4,a,Partial pooling,task held out,,27.22,,,,RMSE pp,computed,
+FigS4,a,Partial pooling,repository held out,,27.53,,,,RMSE pp,computed,
+FigS4,b,Additive,,,-0.12558714888035866,-2.8684922648891273,2.03272272530788,200.0,pp,computed,RMSE minus stage RMSE; complete-refit task-and-run bootstrap; worse than stage in 43% of replicates
+FigS4,b,Decision- time,,,0.002545351816574115,-2.508857804802706,1.9245623005530235,200.0,pp,computed,RMSE minus stage RMSE; complete-refit task-and-run bootstrap; worse than stage in 50% of replicates
+FigS4,b,Substitute mean,,,-0.7942972243052737,-4.0960724127273584,2.6575391686165775,200.0,pp,computed,RMSE minus stage RMSE; complete-refit task-and-run bootstrap; worse than stage in 30% of replicates
+FigS4,b,Zero effect,,,-2.4130733062565275,-6.057745095897933,1.5769881960147518,200.0,pp,computed,RMSE minus stage RMSE; complete-refit task-and-run bootstrap; worse than stage in 9% of replicates
+FigS4,c,F1,,,8.0,,,22.0,states with adjacent disagreement,observed,merged half-level score
+FigS4,c,F2,,,6.0,,,22.0,states with adjacent disagreement,observed,merged half-level score
+FigS4,c,F3,,,6.0,,,22.0,states with adjacent disagreement,observed,merged half-level score
+FigS4,c,F4,,,14.0,,,22.0,states with adjacent disagreement,observed,merged half-level score
+FigS4,c,F5,,,8.0,,,22.0,states with adjacent disagreement,observed,merged half-level score
+FigS4,c,F6,,,12.0,,,22.0,states with adjacent disagreement,observed,merged half-level score

@@ -1,0 +1,28 @@
+﻿figure,panel,label,series,x,value,lower,upper,n,unit,status,note
+FigS2,a,Mini,,,-6.075837742504408,-21.064980158730155,7.923445767195761,10000.0,pp,computed,"task-balanced substitution effect; two-level bootstrap (tasks, then runs within arm)"
+FigS2,a,DeepSeek,,,-6.417548500881836,-23.410879629629626,5.948798500881818,10000.0,pp,computed,"task-balanced substitution effect; two-level bootstrap (tasks, then runs within arm)"
+FigS2,b,Mini,Observed,,81.56650911546254,49.47629037893643,100.0,,% of task-weighted damage in top four states,computed,point = observed share (row 1) or median
+FigS2,b,Mini,Cross-fitted,,49.73246585399272,11.51372638103327,82.62805384008486,,% of task-weighted damage in top four states,computed,point = observed share (row 1) or median
+FigS2,b,Mini,Equal-effect null,,82.56265916097038,60.77576464567308,100.0,,% of task-weighted damage in top four states,computed,point = observed share (row 1) or median
+FigS2,b,DeepSeek,Observed,,95.91280653950953,67.38749936583633,100.00000000000003,,% of task-weighted damage in top four states,computed,point = observed share (row 1) or median
+FigS2,b,DeepSeek,Cross-fitted,,60.206555825265,17.300168031910072,91.27412334104469,,% of task-weighted damage in top four states,computed,point = observed share (row 1) or median
+FigS2,b,DeepSeek,Equal-effect null,,81.8788421735504,59.96083738709835,100.0,,% of task-weighted damage in top four states,computed,point = observed share (row 1) or median
+FigS2,c,Spearman rho,,,0.09927839122549026,-0.262692802848101,0.7274108108554754,10000.0,rho,computed,
+FigS2,d,Mini,task 18 removed,,-6.83531746031746,,,,pp,computed,top-four share = 87.8%
+FigS2,d,Mini,task 37 removed,,-6.83531746031746,,,,pp,computed,top-four share = 81.6%
+FigS2,d,Mini,task 40 removed,,-3.7103174603174605,,,,pp,computed,top-four share = 84.2%
+FigS2,d,Mini,task 45 removed,,-6.83531746031746,,,,pp,computed,top-four share = 81.6%
+FigS2,d,Mini,task 53 removed,,-6.83531746031746,,,,pp,computed,top-four share = 81.6%
+FigS2,d,Mini,task 58 removed,,-3.7103174603174605,,,,pp,computed,top-four share = 84.2%
+FigS2,d,Mini,task 60 removed,,-3.47222222222222,,,,pp,computed,top-four share = 100.0%
+FigS2,d,Mini,task 85 removed,,-9.61309523809523,,,,pp,computed,top-four share = 81.6%
+FigS2,d,Mini,task 92 removed,,-6.83531746031746,,,,pp,computed,top-four share = 81.6%
+FigS2,d,DeepSeek,task 18 removed,,-8.00099206349206,,,,pp,computed,top-four share = 100.0%
+FigS2,d,DeepSeek,task 37 removed,,-7.21974206349206,,,,pp,computed,top-four share = 95.9%
+FigS2,d,DeepSeek,task 40 removed,,-6.282242063492061,,,,pp,computed,top-four share = 100.0%
+FigS2,d,DeepSeek,task 45 removed,,-7.21974206349206,,,,pp,computed,top-four share = 95.9%
+FigS2,d,DeepSeek,task 53 removed,,-7.21974206349206,,,,pp,computed,top-four share = 95.9%
+FigS2,d,DeepSeek,task 58 removed,,-7.21974206349206,,,,pp,computed,top-four share = 95.9%
+FigS2,d,DeepSeek,task 60 removed,,-9.18402777777777,,,,pp,computed,top-four share = 95.9%
+FigS2,d,DeepSeek,task 85 removed,,-4.44196428571428,,,,pp,computed,top-four share = 100.0%
+FigS2,d,DeepSeek,task 92 removed,,-0.96974206349206,,,,pp,computed,top-four share = 100.0%

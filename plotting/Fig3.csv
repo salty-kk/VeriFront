@@ -1,0 +1,392 @@
+﻿figure,panel,label,series,x,value,lower,upper,n,unit,status,note
+Fig3,a,t18s1@1791613049-280338|deepseek-v3.2|090ced685972,Stage,-5.77144262045697,25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s1@1791613049-280338|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-10.858567543383453,25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s1@1791614252-322475|deepseek-v3.2|090ced685972,Stage,-5.77492679500074,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s1@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-10.86429131745814,-25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s2@1791614252-322475|deepseek-v3.2|090ced685972,Stage,-6.55757912341079,16.66666666666666,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s2@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-12.07102254079557,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s3@1791614252-322475|deepseek-v3.2|090ced685972,Stage,-5.54954718714172,-16.66666666666667,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s3@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-10.48998771665161,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s10@1791614063-319742|deepseek-v3.2|090ced685972,Stage,-4.2056040600933295,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s10@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-9.964352687549953,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s2@1791614063-319742|deepseek-v3.2|090ced685972,Stage,-3.4193846437325703,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s2@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-8.46553107997585,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s5@1791612745-277512|deepseek-v3.2|090ced685972,Stage,-3.88036342113056,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s5@1791612745-277512|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-9.4304963860834,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s8@1791614063-319742|deepseek-v3.2|090ced685972,Stage,-4.16632089422325,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s8@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-9.92704697809836,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t40s2@1791613483-305791|deepseek-v3.2|090ced685972,Stage,-2.53012489534918,25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t40s2@1791613483-305791|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-6.00777101981137,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t40s4@1791613483-305791|deepseek-v3.2|090ced685972,Stage,-2.3961348158396403,-40.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t40s4@1791613483-305791|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-5.710274047315609,-50.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t45s1@1791613957-319021|deepseek-v3.2|090ced685972,Stage,-2.67881631547407,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t45s1@1791613957-319021|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-7.38067716947475,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t53s1@1791612802-278586|deepseek-v3.2|090ced685972,Stage,-3.71315298584967,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t53s1@1791612802-278586|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-8.99744417469976,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t58s2@1791612832-278797|deepseek-v3.2|090ced685972,Stage,-3.29482749771301,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t58s2@1791612832-278797|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-6.922650535435911,-25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s2@1791614180-321913|deepseek-v3.2|090ced685972,Stage,-8.26460294103587,50.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s2@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Stage,0.91395439418758,25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s3@1791612902-279436|deepseek-v3.2|090ced685972,Stage,-9.2686541502006,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s3@1791612902-279436|gpt-5.4-mini-2026-03-17|090ced685972,Stage,1.04381431644375,-25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s4@1791614180-321913|deepseek-v3.2|090ced685972,Stage,-8.24807992754117,28.57142857142857,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s4@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Stage,0.91186668157501,-38.0952380952381,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s6@1791612902-279436|deepseek-v3.2|090ced685972,Stage,-3.39101339386973,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s6@1791612902-279436|gpt-5.4-mini-2026-03-17|090ced685972,Stage,0.34917183552738,-71.42857142857143,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s8@1791614180-321913|deepseek-v3.2|090ced685972,Stage,-5.34581673851054,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s8@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Stage,0.5649945869306701,-25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s1@1791613931-318581|deepseek-v3.2|090ced685972,Stage,1.34444644599559,-16.66666666666666,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s1@1791613931-318581|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-13.638675750694729,33.33333333333333,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s1@1791614969-361789|deepseek-v3.2|090ced685972,Stage,2.4680154520439297,16.66666666666666,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s1@1791614969-361789|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-19.09336344093657,16.66666666666666,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s2@1791613931-318581|deepseek-v3.2|090ced685972,Stage,1.45089439021336,-66.66666666666667,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s2@1791613931-318581|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-14.46071421116201,16.66666666666666,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t92s1@1791614994-362003|deepseek-v3.2|090ced685972,Stage,-0.8306614800662301,-50.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t92s1@1791614994-362003|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-7.035178286144079,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,Pearson r,Stage,,-0.4587736277387554,,,44.0,,computed,
+Fig3,a,t18s1@1791613049-280338|deepseek-v3.2|090ced685972,Partial pooling,-6.08301603469911,25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s1@1791613049-280338|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-5.79604160427005,25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s1@1791614252-322475|deepseek-v3.2|090ced685972,Partial pooling,12.03850293550824,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s1@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-1.66532816537217,-25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s2@1791614252-322475|deepseek-v3.2|090ced685972,Partial pooling,-41.35681830860195,16.66666666666666,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s2@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-21.50285153433412,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s3@1791614252-322475|deepseek-v3.2|090ced685972,Partial pooling,-38.44420138305627,-16.66666666666667,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t18s3@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-11.59689891971267,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s10@1791614063-319742|deepseek-v3.2|090ced685972,Partial pooling,-22.74174255192074,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s10@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-6.88259132443057,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s2@1791614063-319742|deepseek-v3.2|090ced685972,Partial pooling,9.34657084103319,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s2@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,3.27216784194521,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s5@1791612745-277512|deepseek-v3.2|090ced685972,Partial pooling,-14.84762994433446,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s5@1791612745-277512|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-2.93861156283273,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s8@1791614063-319742|deepseek-v3.2|090ced685972,Partial pooling,-14.92649834942616,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t37s8@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-2.96495994968373,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t40s2@1791613483-305791|deepseek-v3.2|090ced685972,Partial pooling,0.6840577867068001,25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t40s2@1791613483-305791|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,19.48418309902392,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t40s4@1791613483-305791|deepseek-v3.2|090ced685972,Partial pooling,-21.08578851302008,-40.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t40s4@1791613483-305791|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,4.13670079878901,-50.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t45s1@1791613957-319021|deepseek-v3.2|090ced685972,Partial pooling,-1.20589920675828,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t45s1@1791613957-319021|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-0.48452205838108,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t53s1@1791612802-278586|deepseek-v3.2|090ced685972,Partial pooling,1.5749884013637,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t53s1@1791612802-278586|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-1.56316988307564,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t58s2@1791612832-278797|deepseek-v3.2|090ced685972,Partial pooling,9.47714111299028,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t58s2@1791612832-278797|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-1.6514850085245498,-25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s2@1791614180-321913|deepseek-v3.2|090ced685972,Partial pooling,0.76910678999507,50.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s2@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-0.4687465617400499,25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s3@1791612902-279436|deepseek-v3.2|090ced685972,Partial pooling,-32.63753921568254,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s3@1791612902-279436|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-2.67453063194292,-25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s4@1791614180-321913|deepseek-v3.2|090ced685972,Partial pooling,-10.53100707963551,28.57142857142857,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s4@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,7.25581120350731,-38.0952380952381,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s6@1791612902-279436|deepseek-v3.2|090ced685972,Partial pooling,1.00468458956641,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s6@1791612902-279436|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,0.6478620448679899,-71.42857142857143,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s8@1791614180-321913|deepseek-v3.2|090ced685972,Partial pooling,-1.61692546371891,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t60s8@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,2.09383934192348,-25.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s1@1791613931-318581|deepseek-v3.2|090ced685972,Partial pooling,10.81734771996996,-16.66666666666666,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s1@1791613931-318581|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-15.476755704449449,33.33333333333333,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s1@1791614969-361789|deepseek-v3.2|090ced685972,Partial pooling,-4.15803802600258,16.66666666666666,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s1@1791614969-361789|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-9.80756263420502,16.66666666666666,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s2@1791613931-318581|deepseek-v3.2|090ced685972,Partial pooling,-13.7640474082882,-66.66666666666667,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t85s2@1791613931-318581|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-15.61620034005411,16.66666666666666,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t92s1@1791614994-362003|deepseek-v3.2|090ced685972,Partial pooling,4.67636336441883,-50.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,t92s1@1791614994-362003|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-1.07003266977552,0.0,,,,pp,observed,x = task-held-out prediction; value = observed effect
+Fig3,a,Pearson r,Partial pooling,,-0.1162561230848768,,,44.0,,computed,
+Fig3,b,Stage,task holdout,,25.70804902411181,,,,pp,observed,
+Fig3,b,Stage,repository holdout,,26.64137295332018,,,,pp,observed,
+Fig3,b,+ proxies,task holdout,,25.83993935075815,,,,pp,observed,
+Fig3,b,+ proxies,repository holdout,,26.871650763169654,,,,pp,observed,
+Fig3,b,+ interaction,task holdout,,27.19283612028523,,,,pp,observed,
+Fig3,b,+ interaction,repository holdout,,27.27835822660689,,,,pp,observed,
+Fig3,b,Partial pooling,task holdout,,27.221841786281004,,,,pp,observed,
+Fig3,b,Partial pooling,repository holdout,,27.525241510789904,,,,pp,observed,
+Fig3,c,+ proxies,,,-0.14915255739753,-2.641218208780586,2.2977820162862925,200.0,pp,computed,IQR -0.70 to 0.59; share>0 = 0.455
+Fig3,c,+ interaction,,,2.47476199566642,-4.018748481586994,9.26294641546608,200.0,pp,computed,IQR 0.53 to 4.68; share>0 = 0.835
+Fig3,c,Partial pooling,,,2.67193307656411,-4.345780925037675,9.589732857414848,200.0,pp,computed,IQR 0.72 to 4.68; share>0 = 0.825
+Fig3,d,Bin 1,Stage,-11.461126145320282,5.555555556,0.0,16.66666667,4.0,pp,computed,"11 contrasts per bin; n = tasks represented in the bin (a task can contribute to several bins); task bootstrap, 4,000 draws; predictions fixed"
+Fig3,d,Bin 2,Stage,-7.387530401598301,3.521825397,-7.589285714,16.46825397,8.0,pp,computed,"11 contrasts per bin; n = tasks represented in the bin (a task can contribute to several bins); task bootstrap, 4,000 draws; predictions fixed"
+Fig3,d,Bin 3,Stage,-4.176135907782735,-9.523809524,-23.80952381,0.0,7.0,pp,computed,"11 contrasts per bin; n = tasks represented in the bin (a task can contribute to several bins); task bootstrap, 4,000 draws; predictions fixed"
+Fig3,d,Bin 4,Stage,-0.1956447191608672,-26.65674603,-43.05555556,-12.35119048,4.0,pp,computed,"11 contrasts per bin; n = tasks represented in the bin (a task can contribute to several bins); task bootstrap, 4,000 draws; predictions fixed"
+Fig3,d,Bin 1,Partial pooling,-23.98978191403821,-9.111111111,-25.11111111,-7.401486831e-16,5.0,pp,computed,"11 contrasts per bin; n = tasks represented in the bin (a task can contribute to several bins); task bootstrap, 4,000 draws; predictions fixed"
+Fig3,d,Bin 2,Partial pooling,-6.033236161472215,6.175595238,0.8928571429,12.94642857,4.0,pp,computed,"11 contrasts per bin; n = tasks represented in the bin (a task can contribute to several bins); task bootstrap, 4,000 draws; predictions fixed"
+Fig3,d,Bin 3,Partial pooling,-0.729774021240748,0.119047619,-12.38095238,12.5,6.0,pp,computed,"11 contrasts per bin; n = tasks represented in the bin (a task can contribute to several bins); task bootstrap, 4,000 draws; predictions fixed"
+Fig3,d,Bin 4,Partial pooling,7.672372512170258,-15.40178571,-28.7202381,-4.16108631,8.0,pp,computed,"11 contrasts per bin; n = tasks represented in the bin (a task can contribute to several bins); task bootstrap, 4,000 draws; predictions fixed"
+Fig3,e,Stage,task holdout,2.272727272727273,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,4.545454545454546,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,6.8181818181818175,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,9.090909090909092,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,11.363636363636363,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,13.636363636363637,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,15.909090909090908,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,18.181818181818183,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,20.454545454545457,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,22.727272727272727,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,25.0,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,27.27272727272727,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,29.545454545454547,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,31.818181818181817,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,34.090909090909086,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,36.36363636363637,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,38.63636363636363,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,40.909090909090914,16.438785095501512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,43.18181818181818,16.438785095501512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,45.45454545454545,16.438785095501512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,47.72727272727273,16.438785095501512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,50.0,16.438785095501512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,52.27272727272727,29.589813171902723,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,54.54545454545454,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,56.81818181818182,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,59.09090909090909,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,61.36363636363637,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,63.63636363636363,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,65.9090909090909,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,68.18181818181817,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,70.45454545454545,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,72.72727272727273,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,75.0,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,77.27272727272727,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,79.54545454545455,42.302473645757225,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,81.81818181818183,68.60452979855964,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,84.0909090909091,76.11940298507463,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,86.36363636363636,78.74960860035486,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,88.63636363636364,82.75754096649618,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,90.9090909090909,82.75754096649618,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,93.18181818181816,85.38774658177643,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,95.45454545454544,88.31019726542114,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,97.72727272727272,100.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Stage,task holdout,100.0,100.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,2.272727272727273,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,4.545454545454546,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,6.8181818181818175,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,9.090909090909092,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,11.363636363636363,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,13.636363636363637,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,15.909090909090908,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,18.181818181818183,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,20.454545454545457,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,22.727272727272727,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,25.0,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,27.27272727272727,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,29.545454545454547,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,31.818181818181817,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,34.090909090909086,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,36.36363636363637,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,38.63636363636363,3.2877570191003027,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,40.909090909090914,16.438785095501512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,43.18181818181818,29.589813171902723,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,45.45454545454545,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,47.72727272727273,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,50.0,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,52.27272727272727,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,54.54545454545454,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,56.81818181818182,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,59.09090909090909,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,61.36363636363637,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,63.63636363636363,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,65.9090909090909,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,68.18181818181817,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,70.45454545454545,31.781651184636257,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,72.72727272727273,42.302473645757225,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,75.0,42.302473645757225,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,77.27272727272727,42.302473645757225,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,79.54545454545455,42.302473645757225,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,81.81818181818183,68.60452979855964,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,84.0909090909091,76.11940298507463,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,86.36363636363636,78.74960860035486,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,88.63636363636364,78.74960860035486,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,90.9090909090909,81.67205928399957,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,93.18181818181816,93.36186201857844,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,95.45454545454544,97.36979438471975,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,97.72727272727272,100.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ proxies,task holdout,100.0,100.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,2.272727272727273,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,4.545454545454546,2.191838012733536,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,6.8181818181818175,2.191838012733536,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,9.090909090909092,2.191838012733536,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,11.363636363636363,2.191838012733536,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,13.636363636363637,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,15.909090909090908,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,18.181818181818183,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,20.454545454545457,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,22.727272727272727,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,25.0,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,27.27272727272727,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,29.545454545454547,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,31.818181818181817,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,34.090909090909086,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,36.36363636363637,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,38.63636363636363,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,40.909090909090914,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,43.18181818181818,27.0326688237136,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,45.45454545454545,40.18369690011481,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,47.72727272727273,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,50.0,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,52.27272727272727,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,54.54545454545454,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,56.81818181818182,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,59.09090909090909,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,61.36363636363637,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,63.63636363636363,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,65.9090909090909,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,68.18181818181817,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,70.45454545454545,50.98632710573009,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,72.72727272727273,50.98632710573009,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,75.0,50.98632710573009,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,77.27272727272727,50.98632710573009,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,79.54545454545455,53.61653272101034,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,81.81818181818183,53.61653272101034,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,84.0909090909091,66.76756079741155,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,86.36363636363636,93.06961695021396,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,88.63636363636364,97.07754931635527,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,90.9090909090909,97.07754931635527,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,93.18181818181816,97.07754931635527,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,95.45454545454544,100.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,97.72727272727272,100.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,+ interaction,task holdout,100.0,100.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,2.272727272727273,0.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,4.545454545454546,2.191838012733536,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,6.8181818181818175,2.191838012733536,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,9.090909090909092,2.191838012733536,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,11.363636363636363,2.191838012733536,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,13.636363636363637,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,15.909090909090908,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,18.181818181818183,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,20.454545454545457,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,22.727272727272727,12.712660473854504,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,25.0,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,27.27272727272727,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,29.545454545454547,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,31.818181818181817,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,34.090909090909086,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,36.36363636363637,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,38.63636363636363,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,40.909090909090914,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,43.18181818181818,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,45.45454545454545,24.40246320843336,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,47.72727272727273,27.0326688237136,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,50.0,30.320425842813904,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,52.27272727272727,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,54.54545454545454,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,56.81818181818182,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,59.09090909090909,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,61.36363636363637,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,63.63636363636363,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,65.9090909090909,43.47145391921512,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,68.18181818181817,50.98632710573009,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,70.45454545454545,50.98632710573009,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,72.72727272727273,50.98632710573009,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,75.0,50.98632710573009,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,77.27272727272727,50.98632710573009,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,79.54545454545455,53.61653272101034,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,81.81818181818183,53.61653272101034,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,84.0909090909091,66.76756079741155,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,86.36363636363636,93.06961695021396,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,88.63636363636364,97.07754931635527,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,90.9090909090909,97.07754931635527,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,93.18181818181816,97.07754931635527,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,95.45454545454544,100.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,97.72727272727272,100.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Partial pooling,task holdout,100.0,100.0,,,,% task-weighted damage,computed,"x = % of 44 contrasts flagged, most negative prediction first"
+Fig3,e,Oracle,,2.272727272727273,26.30205615280242,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,4.545454545454546,39.453084229203625,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,6.8181818181818175,52.60411230560484,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,9.090909090909092,64.2939150401837,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,11.363636363636363,74.81473750130466,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,13.636363636363637,82.32961068781964,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,15.909090909090908,86.33754305396096,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,18.181818181818183,89.62530007306125,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,20.454545454545457,92.54775075670597,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,22.727272727272727,95.1779563719862,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,25.0,97.80816198726646,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,27.27272727272727,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,29.545454545454547,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,31.818181818181817,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,34.090909090909086,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,36.36363636363637,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,38.63636363636363,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,40.909090909090914,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,43.18181818181818,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,45.45454545454545,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,47.72727272727273,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,50.0,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,52.27272727272727,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,54.54545454545454,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,56.81818181818182,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,59.09090909090909,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,61.36363636363637,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,63.63636363636363,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,65.9090909090909,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,68.18181818181817,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,70.45454545454545,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,72.72727272727273,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,75.0,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,77.27272727272727,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,79.54545454545455,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,81.81818181818183,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,84.0909090909091,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,86.36363636363636,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,88.63636363636364,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,90.9090909090909,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,93.18181818181816,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,95.45454545454544,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,97.72727272727272,100.0,,,,% task-weighted damage,computed,
+Fig3,e,Oracle,,100.0,100.0,,,,% task-weighted damage,computed,
+Fig3,f,compute_run,Mini,,35.85856754338345,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,Mini,,10.48998771665161,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,Mini,,-44.28972595268439,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,Mini,,7.38067716947475,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,Mini,,-25.564994586930677,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,Mini,,31.12738087782867,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,Mini,,7.035178286144079,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,DeepSeek,,30.77144262045697,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,DeepSeek,,-11.11711947952495,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,DeepSeek,,-37.60386518416036,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,DeepSeek,,2.67881631547407,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,DeepSeek,,5.34581673851054,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,DeepSeek,,-68.11756105688004,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,compute_run,DeepSeek,,-49.16933851993377,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,-14.13570868254186,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,12.07102254079557,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,8.46553107997585,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,9.4304963860834,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,9.92704697809836,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,6.00777101981137,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,-18.07734946456409,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,24.08604560581242,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,-26.043814316443747,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,-39.00710477681311,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,46.97200908402806,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,Mini,,35.76003010760323,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,5.77492679500074,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,23.22424579007745,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,3.4193846437325703,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,3.88036342113056,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,4.16632089422325,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,27.53012489534918,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,3.29482749771301,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,58.26460294103587,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,9.2686541502006,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,36.81950849896974,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,-18.01111311266225,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_inspection,DeepSeek,,14.198651214622732,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_prep,Mini,,8.99744417469976,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,data_prep,DeepSeek,,3.71315298584967,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,fix_rerun,Mini,,9.964352687549953,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,fix_rerun,DeepSeek,,4.2056040600933295,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,method_design,Mini,,-71.77774326409882,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,f,method_design,DeepSeek,,3.39101339386973,,,,pp,computed,observed minus task-held-out stage prediction
+Fig3,g,F1,Mini,,0.0343093022846088,,,22.0,Spearman rho,computed,P = 0.88
+Fig3,g,F1,DeepSeek,,-0.1999486157937546,,,22.0,Spearman rho,computed,P = 0.37
+Fig3,g,F1,Both,,-0.0890753788317987,,,44.0,Spearman rho,computed,P = 0.57
+Fig3,g,F2,Mini,,-0.0062287490152289,,,22.0,Spearman rho,computed,P = 0.98
+Fig3,g,F2,DeepSeek,,-0.3043377344603741,,,22.0,Spearman rho,computed,P = 0.17
+Fig3,g,F2,Both,,-0.1581088225531246,,,44.0,Spearman rho,computed,P = 0.31
+Fig3,g,F3,Mini,,-0.1791176856454943,,,22.0,Spearman rho,computed,P = 0.43
+Fig3,g,F3,DeepSeek,,-0.1865697832815585,,,22.0,Spearman rho,computed,P = 0.41
+Fig3,g,F3,Both,,-0.1824489957785929,,,44.0,Spearman rho,computed,P = 0.24
+Fig3,g,F4,Mini,,-0.0313980852318849,,,22.0,Spearman rho,computed,P = 0.89
+Fig3,g,F4,DeepSeek,,-0.1672711904746023,,,22.0,Spearman rho,computed,P = 0.46
+Fig3,g,F4,Both,,-0.1065297313241783,,,44.0,Spearman rho,computed,P = 0.49
+Fig3,g,F5,Mini,,-0.0549466491557987,,,22.0,Spearman rho,computed,P = 0.81
+Fig3,g,F5,DeepSeek,,-0.3504729705182144,,,22.0,Spearman rho,computed,P = 0.11
+Fig3,g,F5,Both,,-0.2031955986368587,,,44.0,Spearman rho,computed,P = 0.19
+Fig3,g,F6,Mini,,0.1779585356784237,,,22.0,Spearman rho,computed,P = 0.43
+Fig3,g,F6,DeepSeek,,-0.2277068995067787,,,22.0,Spearman rho,computed,P = 0.31
+Fig3,g,F6,Both,,-0.0339911857635032,,,44.0,Spearman rho,computed,P = 0.83

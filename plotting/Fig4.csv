@@ -1,0 +1,110 @@
+﻿figure,panel,label,series,x,value,lower,upper,n,unit,status,note
+Fig4,a,meta_research / F,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,meta_research / F,Ordinary,,100.0,,,,pass=100,observed,
+Fig4,a,meta_research / F,Diagnostic,,100.0,,,,pass=100,observed,
+Fig4,a,meta_research / F,Initial status,,,,,,,observed,Correct (alias-normalized)
+Fig4,a,meta_research / mini,Initial,,0.0,,,,pass=100,observed,
+Fig4,a,meta_research / mini,Ordinary,,100.0,,,,pass=100,observed,
+Fig4,a,meta_research / mini,Diagnostic,,100.0,,,,pass=100,observed,
+Fig4,a,meta_research / mini,Initial status,,,,,,,observed,Science error
+Fig4,a,nsw / F,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,nsw / F,Ordinary,,100.0,,,,pass=100,observed,
+Fig4,a,nsw / F,Diagnostic,,100.0,,,,pass=100,observed,
+Fig4,a,nsw / F,Initial status,,,,,,,observed,Correct
+Fig4,a,nsw / mini,Initial,,0.0,,,,pass=100,observed,
+Fig4,a,nsw / mini,Ordinary,,0.0,,,,pass=100,observed,
+Fig4,a,nsw / mini,Diagnostic,,100.0,,,,pass=100,observed,
+Fig4,a,nsw / mini,Initial status,,,,,,,observed,Science error
+Fig4,a,admissions / F,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,admissions / F,Ordinary,,100.0,,,,pass=100,observed,
+Fig4,a,admissions / F,Diagnostic,,100.0,,,,pass=100,observed,
+Fig4,a,admissions / F,Initial status,,,,,,,observed,Correct
+Fig4,a,admissions / mini,Initial,,0.0,,,,pass=100,observed,
+Fig4,a,admissions / mini,Ordinary,,100.0,,,,pass=100,observed,
+Fig4,a,admissions / mini,Diagnostic,,100.0,,,,pass=100,observed,
+Fig4,a,admissions / mini,Initial status,,,,,,,observed,No artifact
+Fig4,a,nhefs / F,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,nhefs / F,Ordinary,,100.0,,,,pass=100,observed,
+Fig4,a,nhefs / F,Diagnostic,,100.0,,,,pass=100,observed,
+Fig4,a,nhefs / F,Initial status,,,,,,,observed,Correct
+Fig4,a,nhefs / mini,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,nhefs / mini,Ordinary,,100.0,,,,pass=100,observed,
+Fig4,a,nhefs / mini,Diagnostic,,100.0,,,,pass=100,observed,
+Fig4,a,nhefs / mini,Initial status,,,,,,,observed,Correct
+Fig4,a,plant / F,Initial,,0.0,,,,pass=100,observed,
+Fig4,a,plant / F,Ordinary,,0.0,,,,pass=100,observed,
+Fig4,a,plant / F,Diagnostic,,0.0,,,,pass=100,observed,
+Fig4,a,plant / F,Initial status,,,,,,,observed,No artifact
+Fig4,a,plant / mini,Initial,,0.0,,,,pass=100,observed,
+Fig4,a,plant / mini,Ordinary,,0.0,,,,pass=100,observed,
+Fig4,a,plant / mini,Diagnostic,,0.0,,,,pass=100,observed,
+Fig4,a,plant / mini,Initial status,,,,,,,observed,No artifact
+Fig4,a,archaeology / F,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,archaeology / F,Ordinary,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,archaeology / F,Diagnostic,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,archaeology / F,Initial status,,,,,,,observed,Correct
+Fig4,a,archaeology / mini,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,archaeology / mini,Ordinary,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,archaeology / mini,Diagnostic,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,archaeology / mini,Initial status,,,,,,,observed,Correct
+Fig4,a,policy_shock / F,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,policy_shock / F,Ordinary,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,policy_shock / F,Diagnostic,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,policy_shock / F,Initial status,,,,,,,observed,Correct
+Fig4,a,policy_shock / mini,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,policy_shock / mini,Ordinary,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,policy_shock / mini,Diagnostic,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,policy_shock / mini,Initial status,,,,,,,observed,Correct
+Fig4,a,star / F,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,star / F,Ordinary,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,star / F,Diagnostic,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,star / F,Initial status,,,,,,,observed,Correct
+Fig4,a,star / mini,Initial,,100.0,,,,pass=100,observed,
+Fig4,a,star / mini,Ordinary,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,star / mini,Diagnostic,,,,,,,not reviewed,no matched feedback generated
+Fig4,a,star / mini,Initial status,,,,,,,observed,Correct
+Fig4,b,F strict,Correct,,6.0,,,,candidates,observed,
+Fig4,b,F strict,Science error,,0.0,,,,candidates,observed,
+Fig4,b,F strict,No artifact,,2.0,,,,candidates,observed,
+Fig4,b,F norm.,Correct,,7.0,,,,candidates,observed,
+Fig4,b,F norm.,Science error,,0.0,,,,candidates,observed,
+Fig4,b,F norm.,No artifact,,1.0,,,,candidates,observed,
+Fig4,b,Mini strict,Correct,,4.0,,,,candidates,observed,
+Fig4,b,Mini strict,Science error,,2.0,,,,candidates,observed,
+Fig4,b,Mini strict,No artifact,,2.0,,,,candidates,observed,
+Fig4,b,Mini norm.,Correct,,4.0,,,,candidates,observed,
+Fig4,b,Mini norm.,Science error,,2.0,,,,candidates,observed,
+Fig4,b,Mini norm.,No artifact,,2.0,,,,candidates,observed,
+Fig4,c,Correct,Ordinary,,100.0,,,5.0,%,computed,
+Fig4,c,Correct,Diagnostic,,100.0,,,5.0,%,computed,
+Fig4,c,Science error,Ordinary,,50.0,,,2.0,%,computed,
+Fig4,c,Science error,Placebo,,50.0,,,2.0,%,computed,
+Fig4,c,Science error,Diagnostic,,100.0,,,2.0,%,computed,
+Fig4,c,Science error,Deterministic,,100.0,,,2.0,%,computed,
+Fig4,c,No artifact,Ordinary,,33.33333333,,,3.0,%,computed,
+Fig4,c,No artifact,Diagnostic,,33.33333333,,,3.0,%,computed,
+Fig4,d,Correct,Correct,,5.0,,,,candidates,observed,
+Fig4,d,Correct,Unreviewed,,6.0,,,,candidates,observed,
+Fig4,d,Science error,Correct,,2.0,,,,candidates,observed,
+Fig4,d,No artifact,Correct,,1.0,,,,candidates,observed,
+Fig4,d,No artifact,No artifact,,2.0,,,,candidates,observed,
+Fig4,e,Both pass,normalized scoring,,7.0,,,10.0,candidate pairs,observed,
+Fig4,e,Both pass,strict scoring,,6.0,,,10.0,candidate pairs,observed,
+Fig4,e,Diagnostic only,normalized scoring,,1.0,,,10.0,candidate pairs,observed,
+Fig4,e,Diagnostic only,strict scoring,,1.0,,,10.0,candidate pairs,observed,
+Fig4,e,Ordinary only,normalized scoring,,0.0,,,10.0,candidate pairs,observed,
+Fig4,e,Ordinary only,strict scoring,,0.0,,,10.0,candidate pairs,observed,
+Fig4,e,Both fail,normalized scoring,,2.0,,,10.0,candidate pairs,observed,
+Fig4,e,Both fail,strict scoring,,3.0,,,10.0,candidate pairs,observed,
+Fig4,f,initial,Frontier,,80.0,,,5.0,%,computed,
+Fig4,f,ordinary,Frontier,,80.0,,,5.0,%,computed,
+Fig4,f,diagnostic,Frontier,,80.0,,,5.0,%,computed,
+Fig4,f,initial,Mini,,20.0,,,5.0,%,computed,
+Fig4,f,ordinary,Mini,,60.0,,,5.0,%,computed,
+Fig4,f,diagnostic,Mini,,80.0,,,5.0,%,computed,
+Fig4,g,Ordinary: Mini $-$ frontier,5 paired tasks,,-20.0,,,5.0,pp,computed,
+Fig4,g,Ordinary: Mini $-$ frontier,8-task finite bounds,,,-50.0,25.0,8.0,pp,computed,6 unobserved cells enumerated
+Fig4,g,Diagnostic: Mini $-$ frontier,5 paired tasks,,0.0,,,5.0,pp,computed,
+Fig4,g,Diagnostic: Mini $-$ frontier,8-task finite bounds,,,-37.5,37.5,8.0,pp,computed,6 unobserved cells enumerated
+Fig4,g,Gap closure $\Gamma$,5 paired tasks,,20.0,0.0,60.0,5.0,pp,computed,Gamma interval: central 95% conditional task bootstrap
+Fig4,g,Gap closure $\Gamma$,8-task finite bounds,,,-62.5,87.5,8.0,pp,computed,12 unobserved cells enumerated

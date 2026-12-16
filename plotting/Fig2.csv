@@ -1,0 +1,329 @@
+﻿figure,panel,label,series,x,value,lower,upper,n,unit,status,note
+Fig2,a,t18s1@1791613049-280338,Mini,,25.0,,,5.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t18s1@1791614252-322475,Mini,,-25.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t18s2@1791614252-322475,Mini,,0.0,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t18s3@1791614252-322475,Mini,,0.0,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t37s2@1791614063-319742,Mini,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t37s5@1791612745-277512,Mini,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t37s8@1791614063-319742,Mini,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t37s10@1791614063-319742,Mini,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t40s2@1791613483-305791,Mini,,0.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t40s4@1791613483-305791,Mini,,-50.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t45s1@1791613957-319021,Mini,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t53s1@1791612802-278586,Mini,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t58s2@1791612832-278797,Mini,,-25.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t60s2@1791614180-321913,Mini,,25.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t60s3@1791612902-279436,Mini,,-25.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t60s4@1791614180-321913,Mini,,-38.095238095,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t60s6@1791612902-279436,Mini,,-71.428571429,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t60s8@1791614180-321913,Mini,,-25.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t85s1@1791613931-318581,Mini,,33.333333333,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t85s1@1791614969-361789,Mini,,16.666666667,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t85s2@1791613931-318581,Mini,,16.666666667,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t92s1@1791614994-362003,Mini,,0.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t18s1@1791613049-280338,DeepSeek,,25.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t18s1@1791614252-322475,DeepSeek,,0.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t18s2@1791614252-322475,DeepSeek,,16.666666667,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t18s3@1791614252-322475,DeepSeek,,-16.666666667,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t37s2@1791614063-319742,DeepSeek,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t37s5@1791612745-277512,DeepSeek,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t37s8@1791614063-319742,DeepSeek,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t37s10@1791614063-319742,DeepSeek,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t40s2@1791613483-305791,DeepSeek,,25.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t40s4@1791613483-305791,DeepSeek,,-40.0,,,5.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t45s1@1791613957-319021,DeepSeek,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t53s1@1791612802-278586,DeepSeek,,0.0,,,2.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t58s2@1791612832-278797,DeepSeek,,0.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t60s2@1791614180-321913,DeepSeek,,50.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t60s3@1791612902-279436,DeepSeek,,0.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t60s4@1791614180-321913,DeepSeek,,28.571428571,,,5.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t60s6@1791612902-279436,DeepSeek,,0.0,,,7.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t60s8@1791614180-321913,DeepSeek,,0.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t85s1@1791613931-318581,DeepSeek,,-16.666666667,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t85s1@1791614969-361789,DeepSeek,,16.666666667,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t85s2@1791613931-318581,DeepSeek,,-66.666666667,,,6.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t92s1@1791614994-362003,DeepSeek,,-50.0,,,4.0,pp,observed,substitute minus same-state frontier resampling success
+Fig2,a,t18s1@1791613049-280338,Frontier success,,75.0,,,4.0,%,observed,
+Fig2,a,t18s1@1791614252-322475,Frontier success,,100.0,,,4.0,%,observed,
+Fig2,a,t18s2@1791614252-322475,Frontier success,,83.33333333333333,,,6.0,%,observed,
+Fig2,a,t18s3@1791614252-322475,Frontier success,,83.33333333333333,,,6.0,%,observed,
+Fig2,a,t37s2@1791614063-319742,Frontier success,,100.0,,,2.0,%,observed,
+Fig2,a,t37s5@1791612745-277512,Frontier success,,100.0,,,2.0,%,observed,
+Fig2,a,t37s8@1791614063-319742,Frontier success,,100.0,,,2.0,%,observed,
+Fig2,a,t37s10@1791614063-319742,Frontier success,,100.0,,,3.0,%,observed,
+Fig2,a,t40s2@1791613483-305791,Frontier success,,75.0,,,4.0,%,observed,
+Fig2,a,t40s4@1791613483-305791,Frontier success,,100.0,,,4.0,%,observed,
+Fig2,a,t45s1@1791613957-319021,Frontier success,,100.0,,,4.0,%,observed,
+Fig2,a,t53s1@1791612802-278586,Frontier success,,100.0,,,2.0,%,observed,
+Fig2,a,t58s2@1791612832-278797,Frontier success,,100.0,,,4.0,%,observed,
+Fig2,a,t60s2@1791614180-321913,Frontier success,,0.0,,,4.0,%,observed,
+Fig2,a,t60s3@1791612902-279436,Frontier success,,25.0,,,4.0,%,observed,
+Fig2,a,t60s4@1791614180-321913,Frontier success,,71.42857142857143,,,7.0,%,observed,
+Fig2,a,t60s6@1791612902-279436,Frontier success,,71.42857142857143,,,7.0,%,observed,
+Fig2,a,t60s8@1791614180-321913,Frontier success,,75.0,,,4.0,%,observed,
+Fig2,a,t85s1@1791613931-318581,Frontier success,,50.0,,,6.0,%,observed,
+Fig2,a,t85s1@1791614969-361789,Frontier success,,50.0,,,6.0,%,observed,
+Fig2,a,t85s2@1791613931-318581,Frontier success,,83.33333333333333,,,6.0,%,observed,
+Fig2,a,t92s1@1791614994-362003,Frontier success,,75.0,,,4.0,%,observed,
+Fig2,b,t18s1@1791613049-280338,Mini,75.0,100.0,,,5.0,%,observed,
+Fig2,b,t18s1@1791614252-322475,Mini,100.0,75.0,,,4.0,%,observed,
+Fig2,b,t18s2@1791614252-322475,Mini,83.33333333333333,83.33333333333333,,,6.0,%,observed,
+Fig2,b,t18s3@1791614252-322475,Mini,83.33333333333333,83.33333333333333,,,6.0,%,observed,
+Fig2,b,t37s2@1791614063-319742,Mini,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t37s5@1791612745-277512,Mini,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t37s8@1791614063-319742,Mini,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t37s10@1791614063-319742,Mini,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t40s2@1791613483-305791,Mini,75.0,75.0,,,4.0,%,observed,
+Fig2,b,t40s4@1791613483-305791,Mini,100.0,50.0,,,4.0,%,observed,
+Fig2,b,t45s1@1791613957-319021,Mini,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t53s1@1791612802-278586,Mini,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t58s2@1791612832-278797,Mini,100.0,75.0,,,4.0,%,observed,
+Fig2,b,t60s2@1791614180-321913,Mini,0.0,25.0,,,4.0,%,observed,
+Fig2,b,t60s3@1791612902-279436,Mini,25.0,0.0,,,4.0,%,observed,
+Fig2,b,t60s4@1791614180-321913,Mini,71.42857142857143,33.333333333333336,,,6.0,%,observed,
+Fig2,b,t60s6@1791612902-279436,Mini,71.42857142857143,0.0,,,6.0,%,observed,
+Fig2,b,t60s8@1791614180-321913,Mini,75.0,50.0,,,4.0,%,observed,
+Fig2,b,t85s1@1791613931-318581,Mini,50.0,83.33333333333333,,,6.0,%,observed,
+Fig2,b,t85s1@1791614969-361789,Mini,50.0,66.66666666666667,,,6.0,%,observed,
+Fig2,b,t85s2@1791613931-318581,Mini,83.33333333333333,100.0,,,6.0,%,observed,
+Fig2,b,t92s1@1791614994-362003,Mini,75.0,75.0,,,4.0,%,observed,
+Fig2,b,t18s1@1791613049-280338,DeepSeek,75.0,100.0,,,4.0,%,observed,
+Fig2,b,t18s1@1791614252-322475,DeepSeek,100.0,100.0,,,4.0,%,observed,
+Fig2,b,t18s2@1791614252-322475,DeepSeek,83.33333333333333,100.0,,,6.0,%,observed,
+Fig2,b,t18s3@1791614252-322475,DeepSeek,83.33333333333333,66.66666666666667,,,6.0,%,observed,
+Fig2,b,t37s2@1791614063-319742,DeepSeek,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t37s5@1791612745-277512,DeepSeek,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t37s8@1791614063-319742,DeepSeek,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t37s10@1791614063-319742,DeepSeek,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t40s2@1791613483-305791,DeepSeek,75.0,100.0,,,4.0,%,observed,
+Fig2,b,t40s4@1791613483-305791,DeepSeek,100.0,60.0,,,5.0,%,observed,
+Fig2,b,t45s1@1791613957-319021,DeepSeek,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t53s1@1791612802-278586,DeepSeek,100.0,100.0,,,2.0,%,observed,
+Fig2,b,t58s2@1791612832-278797,DeepSeek,100.0,100.0,,,4.0,%,observed,
+Fig2,b,t60s2@1791614180-321913,DeepSeek,0.0,50.0,,,4.0,%,observed,
+Fig2,b,t60s3@1791612902-279436,DeepSeek,25.0,25.0,,,4.0,%,observed,
+Fig2,b,t60s4@1791614180-321913,DeepSeek,71.42857142857143,100.0,,,5.0,%,observed,
+Fig2,b,t60s6@1791612902-279436,DeepSeek,71.42857142857143,71.42857142857143,,,7.0,%,observed,
+Fig2,b,t60s8@1791614180-321913,DeepSeek,75.0,75.0,,,4.0,%,observed,
+Fig2,b,t85s1@1791613931-318581,DeepSeek,50.0,33.333333333333336,,,6.0,%,observed,
+Fig2,b,t85s1@1791614969-361789,DeepSeek,50.0,66.66666666666667,,,6.0,%,observed,
+Fig2,b,t85s2@1791613931-318581,DeepSeek,83.33333333333333,16.666666666666668,,,6.0,%,observed,
+Fig2,b,t92s1@1791614994-362003,DeepSeek,75.0,25.0,,,4.0,%,observed,
+Fig2,c,ECDF,Mini,4.545454545454546,-71.428571429,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,9.090909090909092,-50.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,13.636363636363635,-38.095238095,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,18.181818181818183,-25.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,22.727272727272727,-25.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,27.27272727272727,-25.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,31.818181818181817,-25.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,36.36363636363637,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,40.909090909090914,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,45.45454545454545,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,50.0,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,54.54545454545454,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,59.09090909090909,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,63.63636363636363,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,68.18181818181817,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,72.72727272727273,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,77.27272727272727,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,81.81818181818183,16.666666667,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,86.36363636363636,16.666666667,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,90.9090909090909,25.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,95.45454545454545,25.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,Mini,100.0,33.333333333,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,4.545454545454546,-66.666666667,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,9.090909090909092,-50.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,13.636363636363635,-40.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,18.181818181818183,-16.666666667,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,22.727272727272727,-16.666666667,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,27.27272727272727,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,31.818181818181817,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,36.36363636363637,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,40.909090909090914,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,45.45454545454545,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,50.0,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,54.54545454545454,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,59.09090909090909,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,63.63636363636363,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,68.18181818181817,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,72.72727272727273,0.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,77.27272727272727,16.666666667,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,81.81818181818183,16.666666667,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,86.36363636363636,25.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,90.9090909090909,25.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,95.45454545454545,28.571428571,,,,pp,computed,x = cumulative % of 22 states
+Fig2,c,ECDF,DeepSeek,100.0,50.0,,,,pp,computed,x = cumulative % of 22 states
+Fig2,d,t18s1@1791613049-280338,DeepSeek vs Mini,25.0,25.0,,,,pp,observed,
+Fig2,d,t18s1@1791614252-322475,DeepSeek vs Mini,-25.0,0.0,,,,pp,observed,
+Fig2,d,t18s2@1791614252-322475,DeepSeek vs Mini,0.0,16.666666667,,,,pp,observed,
+Fig2,d,t18s3@1791614252-322475,DeepSeek vs Mini,0.0,-16.666666667,,,,pp,observed,
+Fig2,d,t37s2@1791614063-319742,DeepSeek vs Mini,0.0,0.0,,,,pp,observed,
+Fig2,d,t37s5@1791612745-277512,DeepSeek vs Mini,0.0,0.0,,,,pp,observed,
+Fig2,d,t37s8@1791614063-319742,DeepSeek vs Mini,0.0,0.0,,,,pp,observed,
+Fig2,d,t37s10@1791614063-319742,DeepSeek vs Mini,0.0,0.0,,,,pp,observed,
+Fig2,d,t40s2@1791613483-305791,DeepSeek vs Mini,0.0,25.0,,,,pp,observed,
+Fig2,d,t40s4@1791613483-305791,DeepSeek vs Mini,-50.0,-40.0,,,,pp,observed,
+Fig2,d,t45s1@1791613957-319021,DeepSeek vs Mini,0.0,0.0,,,,pp,observed,
+Fig2,d,t53s1@1791612802-278586,DeepSeek vs Mini,0.0,0.0,,,,pp,observed,
+Fig2,d,t58s2@1791612832-278797,DeepSeek vs Mini,-25.0,0.0,,,,pp,observed,
+Fig2,d,t60s2@1791614180-321913,DeepSeek vs Mini,25.0,50.0,,,,pp,observed,
+Fig2,d,t60s3@1791612902-279436,DeepSeek vs Mini,-25.0,0.0,,,,pp,observed,
+Fig2,d,t60s4@1791614180-321913,DeepSeek vs Mini,-38.095238095,28.571428571,,,,pp,observed,
+Fig2,d,t60s6@1791612902-279436,DeepSeek vs Mini,-71.428571429,0.0,,,,pp,observed,
+Fig2,d,t60s8@1791614180-321913,DeepSeek vs Mini,-25.0,0.0,,,,pp,observed,
+Fig2,d,t85s1@1791613931-318581,DeepSeek vs Mini,33.333333333,-16.666666667,,,,pp,observed,
+Fig2,d,t85s1@1791614969-361789,DeepSeek vs Mini,16.666666667,16.666666667,,,,pp,observed,
+Fig2,d,t85s2@1791613931-318581,DeepSeek vs Mini,16.666666667,-66.666666667,,,,pp,observed,
+Fig2,d,t92s1@1791614994-362003,DeepSeek vs Mini,0.0,-50.0,,,,pp,observed,
+Fig2,d,Spearman rho,22 states,,0.09326270078427924,,,22.0,,computed,two-sided P=0.68
+Fig2,d,both <0,state count,,1.0,,,,states,computed,
+Fig2,d,both 0,state count,,6.0,,,,states,computed,
+Fig2,d,opposite sign,state count,,3.0,,,,states,computed,
+Fig2,e,18,Mini,,0.0104790461392806,-20.04226776096868,21.612179786157764,4.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,37,Mini,,-1.0472926353308545,-26.36276459343852,24.06564754575148,4.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,40,Mini,,-19.848523600270347,-53.50265944672115,14.9442177473778,2.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,45,Mini,,-2.6813648984322924,-59.678697899431086,33.45164023430825,1.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,53,Mini,,0.0262096171129766,-56.71623494534968,56.72060780858799,1.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,58,Mini,,-18.756134037849232,-67.70953920319978,22.60216641049465,1.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,60,Mini,,-23.156601541763028,-42.12407204819003,-1.936633579936954,5.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,85,Mini,,18.63973189022784,-5.077043789384132,43.19216159533892,3.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,92,Mini,,1.014552741173902,-52.06280837873501,53.76328504941723,1.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,18,DeepSeek,,4.817352932415913,-14.617481655780589,25.59516631225265,4.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,37,DeepSeek,,-0.7595211198068913,-26.70981215546417,24.31553056791237,4.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,40,DeepSeek,,-6.283628260349001,-35.58417883427555,26.216192591065173,2.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,45,DeepSeek,,-2.807223131725889,-62.25036773921444,34.30630505635689,1.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,53,DeepSeek,,-0.039850112874179,-58.18186534446004,57.259846184387854,1.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,58,DeepSeek,,0.0061509591569308,-40.52385637495208,36.31591108346818,1.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,60,DeepSeek,,12.791551060351072,-7.808764076688655,33.43053758412873,5.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,85,DeepSeek,,-19.17522727962458,-44.54587037906349,8.393298422194242,3.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,e,92,DeepSeek,,-41.83528825800202,-84.12771144527105,16.78521662305194,1.0,pp,computed,"median and central 95% conditional Jeffreys range, 4,000 draws"
+Fig2,f,compute_run,Mini,,-7.638888888888889,,,7.0,pp,computed,"mean within task, then equal task weight; n = contrasts per substitute"
+Fig2,f,compute_run,DeepSeek,,-25.41666666666667,,,7.0,pp,computed,"mean within task, then equal task weight; n = contrasts per substitute"
+Fig2,f,data_inspection,Mini,,-4.19973544973545,,,12.0,pp,computed,"mean within task, then equal task weight; n = contrasts per substitute"
+Fig2,f,data_inspection,DeepSeek,,9.92063492063492,,,12.0,pp,computed,"mean within task, then equal task weight; n = contrasts per substitute"
+Fig2,f,data_prep,Mini,,0.0,,,1.0,pp,computed,"mean within task, then equal task weight; n = contrasts per substitute"
+Fig2,f,data_prep,DeepSeek,,0.0,,,1.0,pp,computed,"mean within task, then equal task weight; n = contrasts per substitute"
+Fig2,f,fix_rerun,Mini,,0.0,,,1.0,pp,computed,"mean within task, then equal task weight; n = contrasts per substitute"
+Fig2,f,fix_rerun,DeepSeek,,0.0,,,1.0,pp,computed,"mean within task, then equal task weight; n = contrasts per substitute"
+Fig2,f,method_design,Mini,,-71.42857142857143,,,1.0,pp,computed,"mean within task, then equal task weight; n = contrasts per substitute"
+Fig2,f,method_design,DeepSeek,,0.0,,,1.0,pp,computed,"mean within task, then equal task weight; n = contrasts per substitute"
+Fig2,g,t40s4@1791613483-305791|gpt-5.4-mini-2026-03-17|090ced685972,Mini,4.545454545454546,28.35921674544227,,,,% of task-weighted damage,computed,
+Fig2,g,t58s2@1791612832-278797|gpt-5.4-mini-2026-03-17|090ced685972,Mini,9.090909090909092,56.71843349088454,,,,% of task-weighted damage,computed,
+Fig2,g,t60s6@1791612902-279436|gpt-5.4-mini-2026-03-17|090ced685972,Mini,13.636363636363637,72.92370020256584,,,,% of task-weighted damage,computed,
+Fig2,g,t60s4@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Mini,18.181818181818183,81.56650911546254,,,,% of task-weighted damage,computed,
+Fig2,g,t18s1@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Mini,22.727272727272727,88.6563133018231,,,,% of task-weighted damage,computed,
+Fig2,g,t60s8@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Mini,27.27272727272727,94.32815665091157,,,,% of task-weighted damage,computed,
+Fig2,g,t60s3@1791612902-279436|gpt-5.4-mini-2026-03-17|090ced685972,Mini,31.818181818181817,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t18s1@1791613049-280338|gpt-5.4-mini-2026-03-17|090ced685972,Mini,36.36363636363637,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t85s1@1791614969-361789|gpt-5.4-mini-2026-03-17|090ced685972,Mini,40.909090909090914,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t85s1@1791613931-318581|gpt-5.4-mini-2026-03-17|090ced685972,Mini,45.45454545454545,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t60s2@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Mini,50.0,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t45s1@1791613957-319021|gpt-5.4-mini-2026-03-17|090ced685972,Mini,54.54545454545454,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t85s2@1791613931-318581|gpt-5.4-mini-2026-03-17|090ced685972,Mini,59.09090909090909,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t40s2@1791613483-305791|gpt-5.4-mini-2026-03-17|090ced685972,Mini,63.63636363636363,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t37s8@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Mini,68.18181818181817,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t37s5@1791612745-277512|gpt-5.4-mini-2026-03-17|090ced685972,Mini,72.72727272727273,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t37s2@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Mini,77.27272727272727,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t37s10@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Mini,81.81818181818183,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t18s3@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Mini,86.36363636363636,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t18s2@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Mini,90.9090909090909,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t53s1@1791612802-278586|gpt-5.4-mini-2026-03-17|090ced685972,Mini,95.45454545454544,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t92s1@1791614994-362003|gpt-5.4-mini-2026-03-17|090ced685972,Mini,100.0,100.0,,,,% of task-weighted damage,computed,
+Fig2,g,t92s1@1791614994-362003|deepseek-v3.2|090ced685972,DeepSeek,4.545454545454546,49.04632152588556,,,,% of task-weighted damage,computed,
+Fig2,g,t85s2@1791613931-318581|deepseek-v3.2|090ced685972,DeepSeek,9.090909090909092,70.84468664850137,,,,% of task-weighted damage,computed,
+Fig2,g,t40s4@1791613483-305791|deepseek-v3.2|090ced685972,DeepSeek,13.636363636363637,90.46321525885558,,,,% of task-weighted damage,computed,
+Fig2,g,t85s1@1791613931-318581|deepseek-v3.2|090ced685972,DeepSeek,18.181818181818183,95.91280653950956,,,,% of task-weighted damage,computed,
+Fig2,g,t18s3@1791614252-322475|deepseek-v3.2|090ced685972,DeepSeek,22.727272727272727,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t85s1@1791614969-361789|deepseek-v3.2|090ced685972,DeepSeek,27.27272727272727,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t60s8@1791614180-321913|deepseek-v3.2|090ced685972,DeepSeek,31.818181818181817,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t60s6@1791612902-279436|deepseek-v3.2|090ced685972,DeepSeek,36.36363636363637,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t60s4@1791614180-321913|deepseek-v3.2|090ced685972,DeepSeek,40.909090909090914,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t60s3@1791612902-279436|deepseek-v3.2|090ced685972,DeepSeek,45.45454545454545,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t60s2@1791614180-321913|deepseek-v3.2|090ced685972,DeepSeek,50.0,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t58s2@1791612832-278797|deepseek-v3.2|090ced685972,DeepSeek,54.54545454545454,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t18s1@1791613049-280338|deepseek-v3.2|090ced685972,DeepSeek,59.09090909090909,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t40s2@1791613483-305791|deepseek-v3.2|090ced685972,DeepSeek,63.63636363636363,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t37s8@1791614063-319742|deepseek-v3.2|090ced685972,DeepSeek,68.18181818181817,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t37s5@1791612745-277512|deepseek-v3.2|090ced685972,DeepSeek,72.72727272727273,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t37s2@1791614063-319742|deepseek-v3.2|090ced685972,DeepSeek,77.27272727272727,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t37s10@1791614063-319742|deepseek-v3.2|090ced685972,DeepSeek,81.81818181818183,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t18s2@1791614252-322475|deepseek-v3.2|090ced685972,DeepSeek,86.36363636363636,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t18s1@1791614252-322475|deepseek-v3.2|090ced685972,DeepSeek,90.9090909090909,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t53s1@1791612802-278586|deepseek-v3.2|090ced685972,DeepSeek,95.45454545454544,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,g,t45s1@1791613957-319021|deepseek-v3.2|090ced685972,DeepSeek,100.0,100.00000000000004,,,,% of task-weighted damage,computed,
+Fig2,h,Successful parent,Mini,,-6.07583774250441,,,22.0,pp,computed,task-balanced mean; 9 tasks
+Fig2,h,Successful parent contrast,Mini,,25.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,-25.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,-50.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,-25.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,25.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,-25.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,-38.0952380952381,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,-71.42857142857143,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,-25.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,33.33333333333333,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,16.66666666666666,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,16.66666666666666,,,,pp,observed,
+Fig2,h,Successful parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Successful parent,DeepSeek,,-6.417548500881836,,,22.0,pp,computed,task-balanced mean; 9 tasks
+Fig2,h,Successful parent contrast,DeepSeek,,25.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,16.66666666666666,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,-16.66666666666667,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,25.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,-40.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,50.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,28.57142857142857,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,-16.66666666666666,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,16.66666666666666,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,-66.66666666666667,,,,pp,observed,
+Fig2,h,Successful parent contrast,DeepSeek,,-50.0,,,,pp,observed,
+Fig2,h,Failed parent,Mini,,1.7857142857142856,,,14.0,pp,computed,task-balanced mean; 7 tasks
+Fig2,h,Failed parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,25.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,-16.66666666666666,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,16.66666666666666,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,-25.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,Mini,,0.0,,,,pp,observed,
+Fig2,h,Failed parent,DeepSeek,,2.9648526077097506,,,14.0,pp,computed,task-balanced mean; 7 tasks
+Fig2,h,Failed parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,75.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,-42.85714285714286,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,-16.66666666666666,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,20.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,-25.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,0.0,,,,pp,observed,
+Fig2,h,Failed parent contrast,DeepSeek,,0.0,,,,pp,observed,

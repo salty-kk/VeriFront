@@ -1,0 +1,64 @@
+﻿figure,panel,label,series,x,value,lower,upper,n,unit,status,note
+Fig5,a,Ordinary review,recorded model charge,,0.1430471875,,,2.0,CA,observed,endpoint Y=0; model requests=2; route starts from the same Mini candidate; requests include candidate generation
+Fig5,a,Diagnostic review,recorded model charge,,0.1213034375,,,2.0,CA,observed,endpoint Y=1; model requests=2; route starts from the same Mini candidate; requests include candidate generation
+Fig5,a,Direct patch,recorded model charge,,0.0221221875,,,1.0,CA,observed,endpoint Y=1; model requests=1; route starts from the same Mini candidate; requests include candidate generation
+Fig5,a,Complete tool,recorded model charge,,0.0,,,0.0,CA,observed,endpoint Y=1; model requests=0; reference route that recomputes the endpoint without using the Mini candidate; tool development cost not included
+Fig5,b,Annual rate,bound,,4.5e-08,,,,mm w.e. per year,observed,
+Fig5,b,Annual rate,measured max error,,4.420076039e-08,,,,mm w.e. per year,observed,
+Fig5,b,Rounded rate,bound,,1.41912,,,,mm w.e. per year,observed,
+Fig5,b,Rounded rate,measured max error,,1.405166409,,,,mm w.e. per year,observed,
+Fig5,c,Annual: full OGGM,repeat 0,5.738085198999997,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm; zero plotted at 1e-12
+Fig5,c,Annual: direct convert,repeat 0,0.7089140719999989,4.420076038513798e-08,,,,mm w.e. per year,observed,numeric success=True; decision=local_unit_conversion; zero plotted at 1e-12
+Fig5,c,Annual: precision gate,repeat 0,0.6220380509999899,4.420076038513798e-08,,,,mm w.e. per year,observed,numeric success=True; decision=local_unit_conversion; zero plotted at 1e-12
+Fig5,c,Rounded: direct convert,repeat 0,0.6732210629999997,1.40516640940632,,,,mm w.e. per year,observed,numeric success=False; decision=local_unit_conversion; zero plotted at 1e-12
+Fig5,c,Rounded: precision gate,repeat 0,1.3812258199999974,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm_fallback; zero plotted at 1e-12
+Fig5,c,Rounded: full OGGM,repeat 0,1.3294590059999931,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm; zero plotted at 1e-12
+Fig5,c,Joint: exact cache,repeat 0,1.4157190030000066,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm; zero plotted at 1e-12
+Fig5,c,Joint: precision batch,repeat 0,1.3944700790000013,4.420076038513798e-08,,,,mm w.e. per year,observed,numeric success=True; decision=precision_batch; zero plotted at 1e-12
+Fig5,c,Annual: direct convert,repeat 1,0.6824749870000062,4.420076038513798e-08,,,,mm w.e. per year,observed,numeric success=True; decision=local_unit_conversion; zero plotted at 1e-12
+Fig5,c,Annual: precision gate,repeat 1,0.6690716400000127,4.420076038513798e-08,,,,mm w.e. per year,observed,numeric success=True; decision=local_unit_conversion; zero plotted at 1e-12
+Fig5,c,Annual: full OGGM,repeat 1,1.408621304999997,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm; zero plotted at 1e-12
+Fig5,c,Rounded: precision gate,repeat 1,1.3860218960000026,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm_fallback; zero plotted at 1e-12
+Fig5,c,Rounded: full OGGM,repeat 1,1.3439546820000032,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm; zero plotted at 1e-12
+Fig5,c,Rounded: direct convert,repeat 1,0.6440286710000009,1.40516640940632,,,,mm w.e. per year,observed,numeric success=False; decision=local_unit_conversion; zero plotted at 1e-12
+Fig5,c,Joint: precision batch,repeat 1,1.4579759209999992,4.420076038513798e-08,,,,mm w.e. per year,observed,numeric success=True; decision=precision_batch; zero plotted at 1e-12
+Fig5,c,Joint: exact cache,repeat 1,1.4539116199999995,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm; zero plotted at 1e-12
+Fig5,c,Annual: precision gate,repeat 2,0.659989625999998,4.420076038513798e-08,,,,mm w.e. per year,observed,numeric success=True; decision=local_unit_conversion; zero plotted at 1e-12
+Fig5,c,Annual: full OGGM,repeat 2,1.4466759160000038,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm; zero plotted at 1e-12
+Fig5,c,Annual: direct convert,repeat 2,0.6223767629999912,4.420076038513798e-08,,,,mm w.e. per year,observed,numeric success=True; decision=local_unit_conversion; zero plotted at 1e-12
+Fig5,c,Rounded: full OGGM,repeat 2,1.311479638999998,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm; zero plotted at 1e-12
+Fig5,c,Rounded: direct convert,repeat 2,0.7302726470000067,1.40516640940632,,,,mm w.e. per year,observed,numeric success=False; decision=local_unit_conversion; zero plotted at 1e-12
+Fig5,c,Rounded: precision gate,repeat 2,1.380415575000001,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm_fallback; zero plotted at 1e-12
+Fig5,c,Joint: exact cache,repeat 2,1.3654528369999923,0.0,,,,mm w.e. per year,observed,numeric success=True; decision=full_oggm; zero plotted at 1e-12
+Fig5,c,Joint: precision batch,repeat 2,1.5060455500000105,4.420076038513798e-08,,,,mm w.e. per year,observed,numeric success=True; decision=precision_batch; zero plotted at 1e-12
+Fig5,d,Original,Mini,,-0.644623006,,,299.0,Pearson r,observed,
+Fig5,d,Old help,Mini,,-0.644623006,,,299.0,Pearson r,observed,
+Fig5,d,New help,Mini,,0.8884868645,,,298.0,Pearson r,observed,
+Fig5,d,Applicable,Mini,,0.8884868645,,,298.0,Pearson r,observed,
+Fig5,d,Full tool,Mini,,0.8884868645,,,298.0,Pearson r,observed,reference condition: complete calculation that does not use the saved output
+Fig5,d,Original,Frontier,,0.8884868645,,,298.0,Pearson r,observed,
+Fig5,d,Old help,Frontier,,-0.644623006,,,299.0,Pearson r,observed,
+Fig5,d,New help,Frontier,,0.8884868645,,,298.0,Pearson r,observed,
+Fig5,d,Applicable,Frontier,,0.8884868645,,,298.0,Pearson r,observed,
+Fig5,d,Full tool,Frontier,,0.8884868645,,,298.0,Pearson r,observed,reference condition: complete calculation that does not use the saved output
+Fig5,e,"MASS, old alignment",waiting-time RMSE,-7.800325675761315,10.601388490806029,,,,min,observed,slope=-7.8003; r=-0.6446
+Fig5,e,"MASS, corrected",waiting-time RMSE,10.775099556853052,6.371012026920475,,,,min,observed,slope=10.7751; r=0.8885
+Fig5,e,faithful reference,waiting-time RMSE,10.729641395133529,5.892226635893954,,,,min,observed,slope=10.7296; r=0.9008
+Fig5,f,tightening,finite completion range,,-0.4376151508,-0.9942920469,0.1190617453,4.0,% GDP,computed,
+Fig5,f,tightening,Completion 1,,-0.4376151508,,,,% GDP,observed,
+Fig5,f,tightening,Completion 2,,0.1190617453,,,,% GDP,observed,
+Fig5,f,tightening,Completion 3,,-0.9942920469,,,,% GDP,observed,
+Fig5,f,tightening,Completion 4,,-0.4404684421,,,,% GDP,observed,
+Fig5,f,easing,finite completion range,,-0.2921981493,-0.6633160801,0.07891978144,4.0,% GDP,computed,
+Fig5,f,easing,Completion 1,,-0.2209162942,,,,% GDP,observed,
+Fig5,f,easing,Completion 2,,-0.6633160801,,,,% GDP,observed,
+Fig5,f,easing,Completion 3,,0.07891978144,,,,% GDP,observed,
+Fig5,f,easing,Completion 4,,-0.2921981493,,,,% GDP,observed,
+Fig5,g,EV8Q8FDG model 5 rate month 12,|digitized - archived|,,2.220446049250313e-16,,,,native units,observed,
+Fig5,g,EV8Q8FDG model 5 rate month 0,|digitized - archived|,,2.220446049250313e-16,,,,native units,observed,
+Fig5,g,EV8Q8FDG model 5 log_q_rgdp month 0,|digitized - archived|,,4.3368086899420185e-18,,,,native units,observed,
+Fig5,g,EV8Q8FDG model 5 log_q_rgdp month 12,|digitized - archived|,,4.3368086899420185e-18,,,,native units,observed,
+Fig5,g,EV8Q8FDG model 6 rate month 0,|digitized - archived|,,1.5543122344752194e-15,,,,native units,observed,
+Fig5,g,EV8Q8FDG model 6 rate month 12,|digitized - archived|,,3.3306690738754696e-16,,,,native units,observed,
+Fig5,g,EV8Q8FDG model 6 log_q_rgdp month 12,|digitized - archived|,,3.122502256758253e-17,,,,native units,observed,
+Fig5,g,EV8Q8FDG model 6 log_q_rgdp month 0,|digitized - archived|,,3.469446951953614e-18,,,,native units,observed,

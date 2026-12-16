@@ -1,0 +1,173 @@
+﻿figure,panel,label,series,x,value,lower,upper,n,unit,status,note
+FigS3,a,t18s1@1791613049-280338|deepseek-v3.2|090ced685972,Stage,-5.37343177135033,25.0,,,,pp,observed,repository held out
+FigS3,a,t18s1@1791613049-280338|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-8.87071750293665,25.0,,,,pp,observed,repository held out
+FigS3,a,t18s1@1791614252-322475|deepseek-v3.2|090ced685972,Stage,-5.6037069250743805,0.0,,,,pp,observed,repository held out
+FigS3,a,t18s1@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-9.212998742144949,-25.0,,,,pp,observed,repository held out
+FigS3,a,t18s2@1791614252-322475|deepseek-v3.2|090ced685972,Stage,-6.13235519325401,16.66666666666666,,,,pp,observed,repository held out
+FigS3,a,t18s2@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-9.95207430490858,0.0,,,,pp,observed,repository held out
+FigS3,a,t18s3@1791614252-322475|deepseek-v3.2|090ced685972,Stage,-5.127314341996421,-16.66666666666667,,,,pp,observed,repository held out
+FigS3,a,t18s3@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-8.4975567545349,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s10@1791614063-319742|deepseek-v3.2|090ced685972,Stage,3.34501626668274,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s10@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-19.05243017435507,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s2@1791614063-319742|deepseek-v3.2|090ced685972,Stage,2.19322295793402,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s2@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-16.07708493981066,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s5@1791612745-277512|deepseek-v3.2|090ced685972,Stage,2.74980174836066,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s5@1791612745-277512|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-18.46926475978658,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s8@1791614063-319742|deepseek-v3.2|090ced685972,Stage,3.18624738095181,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s8@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-19.417371403072288,0.0,,,,pp,observed,repository held out
+FigS3,a,t40s2@1791613483-305791|deepseek-v3.2|090ced685972,Stage,-5.49293473035579,25.0,,,,pp,observed,repository held out
+FigS3,a,t40s2@1791613483-305791|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-9.04930455087897,0.0,,,,pp,observed,repository held out
+FigS3,a,t40s4@1791613483-305791|deepseek-v3.2|090ced685972,Stage,-4.99862989688938,-40.0,,,,pp,observed,repository held out
+FigS3,a,t40s4@1791613483-305791|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-8.300021780092969,-50.0,,,,pp,observed,repository held out
+FigS3,a,t45s1@1791613957-319021|deepseek-v3.2|090ced685972,Stage,1.74748859981519,0.0,,,,pp,observed,repository held out
+FigS3,a,t45s1@1791613957-319021|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-13.592592939183628,0.0,,,,pp,observed,repository held out
+FigS3,a,t53s1@1791612802-278586|deepseek-v3.2|090ced685972,Stage,-3.71315298584967,0.0,,,,pp,observed,repository held out
+FigS3,a,t53s1@1791612802-278586|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-8.99744417469976,0.0,,,,pp,observed,repository held out
+FigS3,a,t58s2@1791612832-278797|deepseek-v3.2|090ced685972,Stage,-9.09790543419738,0.0,,,,pp,observed,repository held out
+FigS3,a,t58s2@1791612832-278797|gpt-5.4-mini-2026-03-17|090ced685972,Stage,2.34190161400649,-25.0,,,,pp,observed,repository held out
+FigS3,a,t60s2@1791614180-321913|deepseek-v3.2|090ced685972,Stage,-9.09790543419738,50.0,,,,pp,observed,repository held out
+FigS3,a,t60s2@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Stage,2.34190161400649,25.0,,,,pp,observed,repository held out
+FigS3,a,t60s3@1791612902-279436|deepseek-v3.2|090ced685972,Stage,-9.946325446331231,0.0,,,,pp,observed,repository held out
+FigS3,a,t60s3@1791612902-279436|gpt-5.4-mini-2026-03-17|090ced685972,Stage,2.6079610353510403,-25.0,,,,pp,observed,repository held out
+FigS3,a,t60s4@1791614180-321913|deepseek-v3.2|090ced685972,Stage,-8.915742919841211,28.57142857142857,,,,pp,observed,repository held out
+FigS3,a,t60s4@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Stage,2.28640908827476,-38.0952380952381,,,,pp,observed,repository held out
+FigS3,a,t60s6@1791612902-279436|deepseek-v3.2|090ced685972,Stage,-3.7504393552277295,0.0,,,,pp,observed,repository held out
+FigS3,a,t60s6@1791612902-279436|gpt-5.4-mini-2026-03-17|090ced685972,Stage,0.88130742552403,-71.42857142857143,,,,pp,observed,repository held out
+FigS3,a,t60s8@1791614180-321913|deepseek-v3.2|090ced685972,Stage,-5.67349810983633,0.0,,,,pp,observed,repository held out
+FigS3,a,t60s8@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Stage,1.37263241593689,-25.0,,,,pp,observed,repository held out
+FigS3,a,t85s1@1791613931-318581|deepseek-v3.2|090ced685972,Stage,2.20757613503661,-16.66666666666666,,,,pp,observed,repository held out
+FigS3,a,t85s1@1791613931-318581|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-16.149522590628628,33.33333333333333,,,,pp,observed,repository held out
+FigS3,a,t85s1@1791614969-361789|deepseek-v3.2|090ced685972,Stage,2.6120467195437,16.66666666666666,,,,pp,observed,repository held out
+FigS3,a,t85s1@1791614969-361789|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-17.96598534552804,16.66666666666666,,,,pp,observed,repository held out
+FigS3,a,t85s2@1791613931-318581|deepseek-v3.2|090ced685972,Stage,1.92940810570536,-66.66666666666667,,,,pp,observed,repository held out
+FigS3,a,t85s2@1791613931-318581|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-14.65974252324815,16.66666666666666,,,,pp,observed,repository held out
+FigS3,a,t92s1@1791614994-362003|deepseek-v3.2|090ced685972,Stage,-0.8306614800662301,-50.0,,,,pp,observed,repository held out
+FigS3,a,t92s1@1791614994-362003|gpt-5.4-mini-2026-03-17|090ced685972,Stage,-7.035178286144079,0.0,,,,pp,observed,repository held out
+FigS3,a,t18s1@1791613049-280338|deepseek-v3.2|090ced685972,Partial pooling,-7.97845375639918,25.0,,,,pp,observed,repository held out
+FigS3,a,t18s1@1791613049-280338|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-4.64283242491455,25.0,,,,pp,observed,repository held out
+FigS3,a,t18s1@1791614252-322475|deepseek-v3.2|090ced685972,Partial pooling,9.24078444497092,0.0,,,,pp,observed,repository held out
+FigS3,a,t18s1@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,3.1340253043024404,-25.0,,,,pp,observed,repository held out
+FigS3,a,t18s2@1791614252-322475|deepseek-v3.2|090ced685972,Partial pooling,-37.469439583919176,16.66666666666666,,,,pp,observed,repository held out
+FigS3,a,t18s2@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-10.49583854132312,0.0,,,,pp,observed,repository held out
+FigS3,a,t18s3@1791614252-322475|deepseek-v3.2|090ced685972,Partial pooling,-36.70611302842363,-16.66666666666667,,,,pp,observed,repository held out
+FigS3,a,t18s3@1791614252-322475|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-0.28917556051087,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s10@1791614063-319742|deepseek-v3.2|090ced685972,Partial pooling,-3.51301146115644,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s10@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-16.869092918830788,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s2@1791614063-319742|deepseek-v3.2|090ced685972,Partial pooling,13.272923573691989,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s2@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-7.628978576698499,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s5@1791612745-277512|deepseek-v3.2|090ced685972,Partial pooling,10.63933649614221,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s5@1791612745-277512|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-18.9871265750477,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s8@1791614063-319742|deepseek-v3.2|090ced685972,Partial pooling,10.101251889389069,0.0,,,,pp,observed,repository held out
+FigS3,a,t37s8@1791614063-319742|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-18.51988088112451,0.0,,,,pp,observed,repository held out
+FigS3,a,t40s2@1791613483-305791|deepseek-v3.2|090ced685972,Partial pooling,1.8176505639414,25.0,,,,pp,observed,repository held out
+FigS3,a,t40s2@1791613483-305791|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,24.16200277981169,0.0,,,,pp,observed,repository held out
+FigS3,a,t40s4@1791613483-305791|deepseek-v3.2|090ced685972,Partial pooling,-32.92640673468022,-40.0,,,,pp,observed,repository held out
+FigS3,a,t40s4@1791613483-305791|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,3.95104877501074,-50.0,,,,pp,observed,repository held out
+FigS3,a,t45s1@1791613957-319021|deepseek-v3.2|090ced685972,Partial pooling,-2.38845502269609,0.0,,,,pp,observed,repository held out
+FigS3,a,t45s1@1791613957-319021|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-6.303244405941539,0.0,,,,pp,observed,repository held out
+FigS3,a,t53s1@1791612802-278586|deepseek-v3.2|090ced685972,Partial pooling,1.5749884013637,0.0,,,,pp,observed,repository held out
+FigS3,a,t53s1@1791612802-278586|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-1.56316988307564,0.0,,,,pp,observed,repository held out
+FigS3,a,t58s2@1791612832-278797|deepseek-v3.2|090ced685972,Partial pooling,0.66376148640847,0.0,,,,pp,observed,repository held out
+FigS3,a,t58s2@1791612832-278797|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,4.14039104700458,-25.0,,,,pp,observed,repository held out
+FigS3,a,t60s2@1791614180-321913|deepseek-v3.2|090ced685972,Partial pooling,0.66376148640847,50.0,,,,pp,observed,repository held out
+FigS3,a,t60s2@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,4.14039104700458,25.0,,,,pp,observed,repository held out
+FigS3,a,t60s3@1791612902-279436|deepseek-v3.2|090ced685972,Partial pooling,-32.55001623880731,0.0,,,,pp,observed,repository held out
+FigS3,a,t60s3@1791612902-279436|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-2.9318225802478297,-25.0,,,,pp,observed,repository held out
+FigS3,a,t60s4@1791614180-321913|deepseek-v3.2|090ced685972,Partial pooling,-12.620808510181512,28.57142857142857,,,,pp,observed,repository held out
+FigS3,a,t60s4@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,11.64653568512505,-38.0952380952381,,,,pp,observed,repository held out
+FigS3,a,t60s6@1791612902-279436|deepseek-v3.2|090ced685972,Partial pooling,1.08007812009608,0.0,,,,pp,observed,repository held out
+FigS3,a,t60s6@1791612902-279436|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,1.8790614993303496,-71.42857142857143,,,,pp,observed,repository held out
+FigS3,a,t60s8@1791614180-321913|deepseek-v3.2|090ced685972,Partial pooling,-1.94615966279629,0.0,,,,pp,observed,repository held out
+FigS3,a,t60s8@1791614180-321913|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,2.65280891342797,-25.0,,,,pp,observed,repository held out
+FigS3,a,t85s1@1791613931-318581|deepseek-v3.2|090ced685972,Partial pooling,14.51488554980952,-16.66666666666666,,,,pp,observed,repository held out
+FigS3,a,t85s1@1791613931-318581|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-18.44085534835676,33.33333333333333,,,,pp,observed,repository held out
+FigS3,a,t85s1@1791614969-361789|deepseek-v3.2|090ced685972,Partial pooling,-2.54641889699333,16.66666666666666,,,,pp,observed,repository held out
+FigS3,a,t85s1@1791614969-361789|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-6.68955880617284,16.66666666666666,,,,pp,observed,repository held out
+FigS3,a,t85s2@1791613931-318581|deepseek-v3.2|090ced685972,Partial pooling,-14.35412591980955,-66.66666666666667,,,,pp,observed,repository held out
+FigS3,a,t85s2@1791613931-318581|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-17.5904937464516,16.66666666666666,,,,pp,observed,repository held out
+FigS3,a,t92s1@1791614994-362003|deepseek-v3.2|090ced685972,Partial pooling,4.67636336441883,-50.0,,,,pp,observed,repository held out
+FigS3,a,t92s1@1791614994-362003|gpt-5.4-mini-2026-03-17|090ced685972,Partial pooling,-1.07003266977552,0.0,,,,pp,observed,repository held out
+FigS3,b,Stage,task holdout,,0.6245568781161105,,,,nats,observed,
+FigS3,b,Stage,repository holdout,,0.6072588500340322,,,,nats,observed,
+FigS3,b,+ proxies,task holdout,,0.6598141070819628,,,,nats,observed,
+FigS3,b,+ proxies,repository holdout,,0.6232278205634125,,,,nats,observed,
+FigS3,b,+ interaction,task holdout,,0.6741792204227749,,,,nats,observed,
+FigS3,b,+ interaction,repository holdout,,0.6328666240971255,,,,nats,observed,
+FigS3,b,Partial pooling,task holdout,,0.6383086644686499,,,,nats,observed,
+FigS3,b,Partial pooling,repository holdout,,0.6109166306617091,,,,nats,observed,
+FigS3,c,Stage,,,31.506758255988444,25.013952648026397,39.400256008801584,,pp,computed,conditional Jeffreys label draws; predictions fixed
+FigS3,c,+ proxies,,,31.59829745068897,25.07476528611019,39.49841428269343,,pp,computed,conditional Jeffreys label draws; predictions fixed
+FigS3,c,+ interaction,,,32.80411448827037,26.34786876275593,40.41260387694216,,pp,computed,conditional Jeffreys label draws; predictions fixed
+FigS3,c,Partial pooling,,,32.84788578968555,26.32859241870333,40.46191451155327,,pp,computed,conditional Jeffreys label draws; predictions fixed
+FigS3,d,18,Task holdout / Stage,,20.56876257875226,,,,pp,observed,
+FigS3,d,37,Task holdout / Stage,,7.247661792493681,,,,pp,observed,
+FigS3,d,40,Task holdout / Stage,,32.2863422794082,,,,pp,observed,
+FigS3,d,45,Task holdout / Stage,,5.552047024839391,,,,pp,observed,
+FigS3,d,53,Task holdout / Stage,,6.882641454164346,,,,pp,observed,
+FigS3,d,58,Task holdout / Stage,,12.993199219277397,,,,pp,observed,
+FigS3,d,60,Task holdout / Stage,,36.690612282487294,,,,pp,observed,
+FigS3,d,85,Task holdout / Stage,,40.04178494025443,,,,pp,observed,
+FigS3,d,92,Task holdout / Stage,,35.12205563464129,,,,pp,observed,
+FigS3,d,18,Task holdout / + proxies,,20.43020220005633,,,,pp,observed,
+FigS3,d,37,Task holdout / + proxies,,7.583056086444706,,,,pp,observed,
+FigS3,d,40,Task holdout / + proxies,,31.960436242293223,,,,pp,observed,
+FigS3,d,45,Task holdout / + proxies,,5.794851346133092,,,,pp,observed,
+FigS3,d,53,Task holdout / + proxies,,6.313119029169245,,,,pp,observed,
+FigS3,d,58,Task holdout / + proxies,,12.61914271065555,,,,pp,observed,
+FigS3,d,60,Task holdout / + proxies,,37.33935498745096,,,,pp,observed,
+FigS3,d,85,Task holdout / + proxies,,40.6287548650257,,,,pp,observed,
+FigS3,d,92,Task holdout / + proxies,,35.147618909413154,,,,pp,observed,
+FigS3,d,18,Task holdout / + interaction,,28.95187776407802,,,,pp,observed,
+FigS3,d,37,Task holdout / + interaction,,11.161683978348504,,,,pp,observed,
+FigS3,d,40,Task holdout / + interaction,,32.85972196257035,,,,pp,observed,
+FigS3,d,45,Task holdout / + interaction,,1.405664866036788,,,,pp,observed,
+FigS3,d,53,Task holdout / + interaction,,1.469326365801349,,,,pp,observed,
+FigS3,d,58,Task holdout / + interaction,,17.562305750399116,,,,pp,observed,
+FigS3,d,60,Task holdout / + interaction,,38.0069342422854,,,,pp,observed,
+FigS3,d,85,Task holdout / + interaction,,37.29532074713352,,,,pp,observed,
+FigS3,d,92,Task holdout / + interaction,,38.26826213119443,,,,pp,observed,
+FigS3,d,18,Task holdout / Partial pooling,,29.66864726130038,,,,pp,observed,
+FigS3,d,37,Task holdout / Partial pooling,,11.849584802162076,,,,pp,observed,
+FigS3,d,40,Task holdout / Partial pooling,,32.6321475170893,,,,pp,observed,
+FigS3,d,45,Task holdout / Partial pooling,,0.918954439000674,,,,pp,observed,
+FigS3,d,53,Task holdout / Partial pooling,,1.5690902695168454,,,,pp,observed,
+FigS3,d,58,Task holdout / Partial pooling,,17.818099730087443,,,,pp,observed,
+FigS3,d,60,Task holdout / Partial pooling,,37.622338874929085,,,,pp,observed,
+FigS3,d,85,Task holdout / Partial pooling,,36.77231659791489,,,,pp,observed,
+FigS3,d,92,Task holdout / Partial pooling,,38.66943030788241,,,,pp,observed,
+FigS3,d,18,Repository holdout / Stage,,19.920486017411925,,,,pp,observed,
+FigS3,d,37,Repository holdout / Stage,,13.102140814948893,,,,pp,observed,
+FigS3,d,40,Repository holdout / Stage,,31.52654862952788,,,,pp,observed,
+FigS3,d,45,Repository holdout / Stage,,9.69051854177135,,,,pp,observed,
+FigS3,d,53,Repository holdout / Stage,,6.882641454164346,,,,pp,observed,
+FigS3,d,58,Repository holdout / Stage,,20.375861542025763,,,,pp,observed,
+FigS3,d,60,Repository holdout / Stage,,37.24719439617127,,,,pp,observed,
+FigS3,d,85,Repository holdout / Stage,,40.59660984592987,,,,pp,observed,
+FigS3,d,92,Repository holdout / Stage,,35.12205563464129,,,,pp,observed,
+FigS3,d,18,Repository holdout / + proxies,,19.690182276349603,,,,pp,observed,
+FigS3,d,37,Repository holdout / + proxies,,13.567652941094726,,,,pp,observed,
+FigS3,d,40,Repository holdout / + proxies,,31.02948172052714,,,,pp,observed,
+FigS3,d,45,Repository holdout / + proxies,,9.616074944710466,,,,pp,observed,
+FigS3,d,53,Repository holdout / + proxies,,6.313119029169245,,,,pp,observed,
+FigS3,d,58,Repository holdout / + proxies,,21.158229987572,,,,pp,observed,
+FigS3,d,60,Repository holdout / + proxies,,38.32859851337059,,,,pp,observed,
+FigS3,d,85,Repository holdout / + proxies,,40.9844564190277,,,,pp,observed,
+FigS3,d,92,Repository holdout / + proxies,,35.147618909413154,,,,pp,observed,
+FigS3,d,18,Repository holdout / + interaction,,26.2097474348704,,,,pp,observed,
+FigS3,d,37,Repository holdout / + interaction,,13.430710866580169,,,,pp,observed,
+FigS3,d,40,Repository holdout / + interaction,,31.74087842597233,,,,pp,observed,
+FigS3,d,45,Repository holdout / + interaction,,4.666381196026141,,,,pp,observed,
+FigS3,d,53,Repository holdout / + interaction,,1.469326365801349,,,,pp,observed,
+FigS3,d,58,Repository holdout / + interaction,,20.774564840822293,,,,pp,observed,
+FigS3,d,60,Repository holdout / + interaction,,38.7244336934982,,,,pp,observed,
+FigS3,d,85,Repository holdout / + interaction,,37.45134177079317,,,,pp,observed,
+FigS3,d,92,Repository holdout / + interaction,,38.26826213119443,,,,pp,observed,
+FigS3,d,18,Repository holdout / Partial pooling,,28.030641856205428,,,,pp,observed,
+FigS3,d,37,Repository holdout / Partial pooling,,13.462944950799724,,,,pp,observed,
+FigS3,d,40,Repository holdout / Partial pooling,,31.94516821568607,,,,pp,observed,
+FigS3,d,45,Repository holdout / Partial pooling,,4.766319724718197,,,,pp,observed,
+FigS3,d,53,Repository holdout / Partial pooling,,1.5690902695168454,,,,pp,observed,
+FigS3,d,58,Repository holdout / Partial pooling,,20.61071286592465,,,,pp,observed,
+FigS3,d,60,Repository holdout / Partial pooling,,38.38017870619639,,,,pp,observed,
+FigS3,d,85,Repository holdout / Partial pooling,,37.58915334785736,,,,pp,observed,
+FigS3,d,92,Repository holdout / Partial pooling,,38.66943030788241,,,,pp,observed,

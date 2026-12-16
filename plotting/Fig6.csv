@@ -1,0 +1,166 @@
+﻿figure,panel,label,series,x,value,lower,upper,n,unit,status,note
+Fig6,a,Frontier,,1.3369629159813123e-14,84.17768959435628,71.51284171,94.44444444,9.0,% task-balanced success,computed,x = % reduction in recorded frontier calls; 22 primary states; interval = central 95% task bootstrap
+Fig6,a,Always Mini,,31.68601371217704,78.10185185185186,61.15740741,91.66666667,9.0,% task-balanced success,computed,x = % reduction in recorded frontier calls; 22 primary states; interval = central 95% task bootstrap
+Fig6,a,Always DeepSeek,,6.34437077301901,77.76014109347442,59.13227513,93.80952381,9.0,% task-balanced success,computed,x = % reduction in recorded frontier calls; 22 primary states; interval = central 95% task bootstrap
+Fig6,a,Static rule,,18.147727800675657,80.12345679012346,65.02777778,92.12962963,9.0,% task-balanced success,computed,x = % reduction in recorded frontier calls; 22 primary states; interval = central 95% task bootstrap
+Fig6,a,Stage router,allowed loss 0,6.75586882504032,85.18298059964728,71.13756614,97.22222222,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Stage router,allowed loss 0.05,8.19611200711495,77.15828924162257,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Stage router,allowed loss 0.1,11.98720373799522,73.34876543209877,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Stage router,allowed loss 0.2,12.68409560028938,73.58024691358024,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Additive router,allowed loss 0,7.9585050673994,79.45546737213404,60.20282187,95.67901235,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Additive router,allowed loss 0.05,11.7177388845748,77.02160493827161,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Additive router,allowed loss 0.1,12.8048901897537,75.26234567901234,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Additive router,allowed loss 0.2,12.572592902322318,73.48765432098764,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Interaction router,allowed loss 0,11.77349023355834,76.66446208112875,56.21693122,94.05864198,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Interaction router,allowed loss 0.05,12.96019751906497,74.99779541446209,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Interaction router,allowed loss 0.1,16.30527845807698,74.99779541446209,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Interaction router,allowed loss 0.2,17.41101354625041,73.22310405643739,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Joint router,allowed loss 0,14.97388314782735,80.76719576719576,68.94179894,91.66666667,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Joint router,allowed loss 0.05,19.29063045483809,79.56790123456791,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Joint router,allowed loss 0.1,24.7263869807326,77.25308641975307,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Joint router,allowed loss 0.2,25.50690586650208,77.48456790123457,,,9.0,% task-balanced success,computed,"filled marker = allowed predicted loss 0; open markers = 5, 10 and 20 pp"
+Fig6,a,Pareto front,,6.75586882504032,85.18298059964728,,,,% task-balanced success,computed,non-dominated allocation rules
+Fig6,a,Pareto front,,14.97388314782735,80.76719576719576,,,,% task-balanced success,computed,non-dominated allocation rules
+Fig6,a,Pareto front,,18.147727800675657,80.12345679012346,,,,% task-balanced success,computed,non-dominated allocation rules
+Fig6,a,Pareto front,,19.29063045483809,79.56790123456791,,,,% task-balanced success,computed,non-dominated allocation rules
+Fig6,a,Pareto front,,31.68601371217704,78.10185185185186,,,,% task-balanced success,computed,non-dominated allocation rules
+Fig6,b,Always Mini,Delegated,,1.0,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Always Mini,Continuation,,0.052491181657849,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Always Mini,Net saved,,1.052491181657849,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Static rule,Delegated,,0.4685185185185185,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Static rule,Continuation,,0.1342813051146387,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Static rule,Net saved,,0.6027998236331573,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Joint router,Delegated,,0.4203703703703703,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Joint router,Continuation,,0.0770061728395063,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Joint router,Net saved,,0.4973765432098767,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Stage router,Delegated,,0.5018518518518519,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Stage router,Continuation,,-0.2774470899470896,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Stage router,Net saved,,0.2244047619047622,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Always DeepSeek,Delegated,,1.0,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Always DeepSeek,Continuation,,-0.7892636684303347,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,b,Always DeepSeek,Net saved,,0.2107363315696653,,,,frontier calls per state,computed,allowed predicted loss 0; Continuation = change in continuation frontier calls (negative = additional calls)
+Fig6,d,A,Correct,,81.0,,,96.0,paired units,observed,terminal status in arm A
+Fig6,d,A,Withheld,,9.0,,,96.0,paired units,observed,terminal status in arm A
+Fig6,d,A,Wrong,,6.0,,,96.0,paired units,observed,terminal status in arm A
+Fig6,d,C,Correct,,81.0,,,96.0,paired units,observed,terminal status in arm C
+Fig6,d,C,Withheld,,10.0,,,96.0,paired units,observed,terminal status in arm C
+Fig6,d,C,Wrong,,5.0,,,96.0,paired units,observed,terminal status in arm C
+Fig6,d,E,Correct,,82.0,,,96.0,paired units,observed,terminal status in arm E
+Fig6,d,E,Withheld,,13.0,,,96.0,paired units,observed,terminal status in arm E
+Fig6,d,E,Wrong,,1.0,,,96.0,paired units,observed,terminal status in arm E
+Fig6,d,A to C,Correct to Correct,,81.0,,,96.0,paired units,observed,
+Fig6,d,A to C,Withheld to Withheld,,9.0,,,96.0,paired units,observed,
+Fig6,d,A to C,Wrong to Withheld,,1.0,,,96.0,paired units,observed,
+Fig6,d,A to C,Wrong to Wrong,,5.0,,,96.0,paired units,observed,
+Fig6,d,C to E,Correct to Correct,,80.0,,,96.0,paired units,observed,
+Fig6,d,C to E,Correct to Withheld,,1.0,,,96.0,paired units,observed,
+Fig6,d,C to E,Withheld to Withheld,,10.0,,,96.0,paired units,observed,
+Fig6,d,C to E,Wrong to Correct,,2.0,,,96.0,paired units,observed,
+Fig6,d,C to E,Wrong to Withheld,,2.0,,,96.0,paired units,observed,
+Fig6,d,C to E,Wrong to Wrong,,1.0,,,96.0,paired units,observed,
+Fig6,e,E minus A,Correct,,1.041666666666663,-2.083333333333337,4.166666666666674,96.0,percentage points,computed,"paired difference; central 95% task-cluster bootstrap (10,000 draws, 12 tasks); one-sided 95% bounds -2.08 and 4.17 pp"
+Fig6,e,E minus C,Correct,,1.041666666666663,-2.083333333333337,4.166666666666674,96.0,percentage points,computed,"paired difference; central 95% task-cluster bootstrap (10,000 draws, 12 tasks); one-sided 95% bounds -2.08 and 4.17 pp"
+Fig6,e,E minus A,Wrong,,-5.208333333333334,-8.333333333333334,-2.083333333333333,96.0,percentage points,computed,"paired difference; central 95% task-cluster bootstrap (10,000 draws, 12 tasks); one-sided 95% bounds -8.33 and -2.08 pp"
+Fig6,e,E minus C,Wrong,,-4.166666666666667,-7.291666666666667,-1.0416666666666665,96.0,percentage points,computed,"paired difference; central 95% task-cluster bootstrap (10,000 draws, 12 tasks); one-sided 95% bounds -7.29 and -1.04 pp"
+Fig6,e,E minus A,Withheld,,4.166666666666666,1.0416666666666656,7.291666666666667,96.0,percentage points,computed,"paired difference; central 95% task-cluster bootstrap (10,000 draws, 12 tasks); one-sided 95% bounds 1.04 and 7.29 pp"
+Fig6,e,E minus C,Withheld,,3.1249999999999987,0.0,6.250000000000002,96.0,percentage points,computed,"paired difference; central 95% task-cluster bootstrap (10,000 draws, 12 tasks); one-sided 95% bounds 1.04 and 6.25 pp"
+Fig6,f,D,TP,,3.0,,,86.0,artifacts delivered by arm C,observed,"rows = checker decision (flagged, passed); columns = true status (wrong, correct)"
+Fig6,f,D,FP,,2.0,,,86.0,artifacts delivered by arm C,observed,"rows = checker decision (flagged, passed); columns = true status (wrong, correct)"
+Fig6,f,D,FN,,2.0,,,86.0,artifacts delivered by arm C,observed,"rows = checker decision (flagged, passed); columns = true status (wrong, correct)"
+Fig6,f,D,TN,,79.0,,,86.0,artifacts delivered by arm C,observed,"rows = checker decision (flagged, passed); columns = true status (wrong, correct)"
+Fig6,f,D,repair successes,,1.0,,,3.0,flagged wrong artifacts,observed,
+Fig6,f,E,TP,,4.0,,,86.0,artifacts delivered by arm C,observed,"rows = checker decision (flagged, passed); columns = true status (wrong, correct)"
+Fig6,f,E,FP,,1.0,,,86.0,artifacts delivered by arm C,observed,"rows = checker decision (flagged, passed); columns = true status (wrong, correct)"
+Fig6,f,E,FN,,1.0,,,86.0,artifacts delivered by arm C,observed,"rows = checker decision (flagged, passed); columns = true status (wrong, correct)"
+Fig6,f,E,TN,,80.0,,,86.0,artifacts delivered by arm C,observed,"rows = checker decision (flagged, passed); columns = true status (wrong, correct)"
+Fig6,f,E,repair successes,,2.0,,,4.0,flagged wrong artifacts,observed,
+Fig6,g,A,NT01,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,A,NT02,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,A,NT03,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,A,NT04,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,A,NT05,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,A,NT06,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,A,NT07,,6.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=1
+Fig6,g,A,NT08,,6.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=1
+Fig6,g,A,NT09,,6.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=1
+Fig6,g,A,NT10,,7.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=0
+Fig6,g,A,NT11,,7.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=0
+Fig6,g,A,NT12,,7.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=0
+Fig6,g,B,NT01,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,B,NT02,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,B,NT03,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,B,NT04,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,B,NT05,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,B,NT06,,7.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=0
+Fig6,g,B,NT07,,6.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=1
+Fig6,g,B,NT08,,6.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=1
+Fig6,g,B,NT09,,6.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=1
+Fig6,g,B,NT10,,7.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=0
+Fig6,g,B,NT11,,7.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=0
+Fig6,g,B,NT12,,6.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=2
+Fig6,g,C,NT01,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,C,NT02,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,C,NT03,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,C,NT04,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,C,NT05,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,C,NT06,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,C,NT07,,6.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=1
+Fig6,g,C,NT08,,6.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=1
+Fig6,g,C,NT09,,6.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=1
+Fig6,g,C,NT10,,7.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=0
+Fig6,g,C,NT11,,7.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=0
+Fig6,g,C,NT12,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,D,NT01,,6.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=2
+Fig6,g,D,NT02,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,D,NT03,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,D,NT04,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,D,NT05,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,D,NT06,,6.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=2
+Fig6,g,D,NT07,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,D,NT08,,6.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=2
+Fig6,g,D,NT09,,6.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=2
+Fig6,g,D,NT10,,7.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=0
+Fig6,g,D,NT11,,7.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=0
+Fig6,g,D,NT12,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,E,NT01,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,E,NT02,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,E,NT03,,6.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=2
+Fig6,g,E,NT04,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,E,NT05,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,E,NT06,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,g,E,NT07,,6.0,,,8.0,correct deliveries of 8,observed,wrong=1; withheld=1
+Fig6,g,E,NT08,,6.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=2
+Fig6,g,E,NT09,,6.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=2
+Fig6,g,E,NT10,,8.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=0
+Fig6,g,E,NT11,,8.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=0
+Fig6,g,E,NT12,,7.0,,,8.0,correct deliveries of 8,observed,wrong=0; withheld=1
+Fig6,h,A,wrong delivery,200.20833333333331,6.25,3.125,9.375,96.0,% of workflows,computed,"x = model cost per workflow, 1e-3 USD (95% interval 193.4 to 207.6); central 95% task-cluster bootstrap"
+Fig6,h,B,wrong delivery,165.40364583333334,6.25,3.125,9.375,96.0,% of workflows,computed,"x = model cost per workflow, 1e-3 USD (95% interval 159.1 to 170.5); central 95% task-cluster bootstrap"
+Fig6,h,C,wrong delivery,172.02135416666664,5.208333333333334,2.083333333333333,8.333333333333332,96.0,% of workflows,computed,"x = model cost per workflow, 1e-3 USD (95% interval 165.6 to 177.8); central 95% task-cluster bootstrap"
+Fig6,h,D,wrong delivery,177.6385416666666,2.083333333333333,0.0,5.208333333333334,96.0,% of workflows,computed,"x = model cost per workflow, 1e-3 USD (95% interval 171.8 to 183.9); central 95% task-cluster bootstrap"
+Fig6,h,E,wrong delivery,181.06041666666664,1.0416666666666665,0.0,3.125,96.0,% of workflows,computed,"x = model cost per workflow, 1e-3 USD (95% interval 174.6 to 187.1); central 95% task-cluster bootstrap"
+Fig6,i,A,all model calls per workflow,,3.3645833333333335,,,96.0,calls,observed,
+Fig6,i,A,frontier calls per workflow,,3.3645833333333335,,,96.0,calls,observed,
+Fig6,i,B,all model calls per workflow,,3.5625,,,96.0,calls,observed,
+Fig6,i,B,frontier calls per workflow,,2.5625,,,96.0,calls,observed,
+Fig6,i,C,all model calls per workflow,,4.604166666666667,,,96.0,calls,observed,
+Fig6,i,C,frontier calls per workflow,,2.6041666666666665,,,96.0,calls,observed,
+Fig6,i,D,all model calls per workflow,,6.385416666666667,,,96.0,calls,observed,
+Fig6,i,D,frontier calls per workflow,,2.6041666666666665,,,96.0,calls,observed,
+Fig6,i,E,all model calls per workflow,,6.677083333333333,,,96.0,calls,observed,
+Fig6,i,E,frontier calls per workflow,,2.625,,,96.0,calls,observed,
+Fig6,i,A,Frontier execution,,0.20020833333333332,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,B,Frontier execution,,0.15520833333333334,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,C,Frontier execution,,0.16093749999999998,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,D,Frontier execution,,0.16093749999999998,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,E,Frontier execution,,0.16354166666666667,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,A,"Delegated roles, candidates",,0.0,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,B,"Delegated roles, candidates",,0.010195312500000001,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,C,"Delegated roles, candidates",,0.011083854166666667,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,D,"Delegated roles, candidates",,0.011083854166666667,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,E,"Delegated roles, candidates",,0.0113390625,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,A,"Check, gate, repair",,0.0,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,B,"Check, gate, repair",,0.0,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,C,"Check, gate, repair",,0.0,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,D,"Check, gate, repair",,0.0056171875,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E
+Fig6,i,E,"Check, gate, repair",,0.006179687499999999,,,96.0,USD per workflow,computed,list prices of 11 Dec 2026 (Supplementary Data 5); shared candidate generation and screening split equally over arms B-E

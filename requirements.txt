@@ -1,0 +1,9 @@
+# Tested with Python 3.12 and the versions below (December 2026).
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+matplotlib==3.11.2
+# Only for running new experiments:
+# datasets            # ScienceAgentBench task sheet from Hugging Face
+# oggm==1.6.2         # glacier control
+# pyreadstat          # reading final5.dta for the class-size control (or pandas.read_stata)
