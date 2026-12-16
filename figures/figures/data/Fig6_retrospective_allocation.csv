@@ -1,0 +1,36 @@
+﻿figure,panel,label,series,x,value,lower,upper,n,unit,status,note
+Fig6,a,Frontier,,1.3369629159813123e-14,84.17768959435628,71.51284171,94.44444444,9.0,% success,computed,"x = % frontier-call reduction; retrospective, 22 states"
+Fig6,a,Always Mini,,31.68601371217704,78.10185185185186,61.15740741,91.66666667,9.0,% success,computed,"x = % frontier-call reduction; retrospective, 22 states"
+Fig6,a,Always DeepSeek,,6.34437077301901,77.76014109347442,59.13227513,93.80952381,9.0,% success,computed,"x = % frontier-call reduction; retrospective, 22 states"
+Fig6,a,Static rule,,18.147727800675657,80.12345679012346,65.02777778,92.12962963,9.0,% success,computed,"x = % frontier-call reduction; retrospective, 22 states"
+Fig6,a,Stage router,allowed loss 0,6.75586882504032,85.18298059964728,71.13756614,97.22222222,9.0,% success,computed,
+Fig6,a,Stage router,allowed loss 0.05,8.19611200711495,77.15828924162257,,,9.0,% success,computed,
+Fig6,a,Stage router,allowed loss 0.1,11.98720373799522,73.34876543209877,,,9.0,% success,computed,
+Fig6,a,Stage router,allowed loss 0.2,12.68409560028938,73.58024691358024,,,9.0,% success,computed,
+Fig6,a,Additive router,allowed loss 0,7.9585050673994,79.45546737213404,60.20282187,95.67901235,9.0,% success,computed,
+Fig6,a,Additive router,allowed loss 0.05,11.7177388845748,77.02160493827161,,,9.0,% success,computed,
+Fig6,a,Additive router,allowed loss 0.1,12.8048901897537,75.26234567901234,,,9.0,% success,computed,
+Fig6,a,Additive router,allowed loss 0.2,12.572592902322318,73.48765432098764,,,9.0,% success,computed,
+Fig6,a,Interaction router,allowed loss 0,11.77349023355834,76.66446208112875,56.21693122,94.05864198,9.0,% success,computed,
+Fig6,a,Interaction router,allowed loss 0.05,12.96019751906497,74.99779541446209,,,9.0,% success,computed,
+Fig6,a,Interaction router,allowed loss 0.1,16.30527845807698,74.99779541446209,,,9.0,% success,computed,
+Fig6,a,Interaction router,allowed loss 0.2,17.41101354625041,73.22310405643739,,,9.0,% success,computed,
+Fig6,a,Joint router,allowed loss 0,14.97388314782735,80.76719576719576,68.94179894,91.66666667,9.0,% success,computed,
+Fig6,a,Joint router,allowed loss 0.05,19.29063045483809,79.56790123456791,,,9.0,% success,computed,
+Fig6,a,Joint router,allowed loss 0.1,24.7263869807326,77.25308641975307,,,9.0,% success,computed,
+Fig6,a,Joint router,allowed loss 0.2,25.50690586650208,77.48456790123457,,,9.0,% success,computed,
+Fig6,b,Stage router,Delegated,,0.5018518518518519,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Stage router,Continuation,,-0.2774470899470896,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Stage router,Net saved,,0.2244047619047622,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Joint router,Delegated,,0.4203703703703703,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Joint router,Continuation,,0.0770061728395063,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Joint router,Net saved,,0.4973765432098767,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Static rule,Delegated,,0.4685185185185185,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Static rule,Continuation,,0.1342813051146387,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Static rule,Net saved,,0.6027998236331573,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Always DeepSeek,Delegated,,1.0,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Always DeepSeek,Continuation,,-0.7892636684303347,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Always DeepSeek,Net saved,,0.2107363315696653,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Always Mini,Delegated,,1.0,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Always Mini,Continuation,,0.052491181657849,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls
+Fig6,b,Always Mini,Net saved,,1.052491181657849,,,,frontier calls per state,computed,Continuation plotted as minus the additional frontier continuation calls

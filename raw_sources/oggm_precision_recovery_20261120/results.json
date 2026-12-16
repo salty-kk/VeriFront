@@ -1,0 +1,888 @@
+{
+  "scope": "Two archived outputs, one task; repetitions are for runtime only.",
+  "receipt": {
+    "constants": {
+      "seconds_per_year": 31536000.0,
+      "ice_density": [
+        900.0
+      ],
+      "oggm_version": "1.6.2"
+    },
+    "scientific_inputs": {
+      "local_glacier.py": "0ec89e4b855eef57548a21ea1a3f65fbb9e386499fc8121ea73524266dc9c6bb",
+      "ocean_glacier/RGI60-11.00001/model_flowlines.pkl": "e91f29ea98d57ebab6509bd118f660078675f4196ae8288ea85780a559bbc375",
+      "ocean_glacier/RGI60-11.00001/mb_calib.json": "4c7982172d0c55cff710592df101dc323e9f840f5b3bb0903afe7a1e9051be91",
+      "ocean_glacier/RGI60-11.00001/climate_historical.nc": "c499b20b778e04a84d9d9cbaa3d60f4afc7ba2ec45cd07d8252d40f5f09f407f"
+    }
+  },
+  "run_id": "faf89118",
+  "new_model_requests": 0,
+  "summary": {
+    "substitute_informative": {
+      "complete": {
+        "passes_per_attempt": [
+          1,
+          1,
+          1
+        ],
+        "median_isolated_execution_seconds": 1.4466759160000038,
+        "median_dispatch_seconds": 1.6611933999229223
+      },
+      "direct_convert": {
+        "passes_per_attempt": [
+          1,
+          1,
+          1
+        ],
+        "median_isolated_execution_seconds": 0.6824749870000062,
+        "median_dispatch_seconds": 0.9221202000044286
+      },
+      "precision_gate": {
+        "passes_per_attempt": [
+          1,
+          1,
+          1
+        ],
+        "median_isolated_execution_seconds": 0.659989625999998,
+        "median_dispatch_seconds": 0.8655739000532776
+      }
+    },
+    "substitute_placebo": {
+      "complete": {
+        "passes_per_attempt": [
+          1,
+          1,
+          1
+        ],
+        "median_isolated_execution_seconds": 1.3294590059999933,
+        "median_dispatch_seconds": 1.5525819000322372
+      },
+      "direct_convert": {
+        "passes_per_attempt": [
+          0,
+          0,
+          0
+        ],
+        "median_isolated_execution_seconds": 0.6732210629999997,
+        "median_dispatch_seconds": 0.9079827999230474
+      },
+      "precision_gate": {
+        "passes_per_attempt": [
+          1,
+          1,
+          1
+        ],
+        "median_isolated_execution_seconds": 1.3812258199999974,
+        "median_dispatch_seconds": 1.630752500030212
+      }
+    },
+    "both": {
+      "exact_task_cache": {
+        "passes_per_attempt": [
+          2,
+          2,
+          2
+        ],
+        "median_isolated_execution_seconds": 1.4157190030000066,
+        "median_dispatch_seconds": 1.630555500043556
+      },
+      "precision_batch": {
+        "passes_per_attempt": [
+          2,
+          2,
+          2
+        ],
+        "median_isolated_execution_seconds": 1.4579759209999992,
+        "median_dispatch_seconds": 1.6928151999600232
+      }
+    }
+  },
+  "records": [
+    {
+      "candidate": "substitute_informative",
+      "repetition": 0,
+      "policy": "complete",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 6.005479100043885,
+      "isolated_execution_seconds": 5.738085198999997,
+      "decision": "full_oggm",
+      "rounding_bound": null,
+      "end_to_end_python_s": 5.156513094000005,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_informative",
+      "repetition": 0,
+      "policy": "direct_convert",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 4.420076038513798e-08,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 0.9654656000202522,
+      "isolated_execution_seconds": 0.7089140719999989,
+      "decision": "local_unit_conversion",
+      "rounding_bound": 4.5e-08,
+      "end_to_end_python_s": 0.6046509470000103,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_informative",
+      "repetition": 0,
+      "policy": "precision_gate",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 4.420076038513798e-08,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 0.8671755999093875,
+      "isolated_execution_seconds": 0.6220380509999899,
+      "decision": "local_unit_conversion",
+      "rounding_bound": 4.5e-08,
+      "end_to_end_python_s": 0.533025729000002,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_placebo",
+      "repetition": 0,
+      "policy": "direct_convert",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 0,
+          "numeric_success": 0,
+          "max_abs_mb_error_mmwe_per_year": 1.4051664094063199,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 0.9079827999230474,
+      "isolated_execution_seconds": 0.6732210629999997,
+      "decision": "local_unit_conversion",
+      "rounding_bound": 1.4191200000000002,
+      "end_to_end_python_s": 0.5842053410000005,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_placebo",
+      "repetition": 0,
+      "policy": "precision_gate",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.658092899946496,
+      "isolated_execution_seconds": 1.3812258199999974,
+      "decision": "full_oggm_fallback",
+      "rounding_bound": 1.4191200000000002,
+      "end_to_end_python_s": 1.2203977589999937,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_placebo",
+      "repetition": 0,
+      "policy": "complete",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.5557488000486046,
+      "isolated_execution_seconds": 1.3294590059999933,
+      "decision": "full_oggm",
+      "rounding_bound": null,
+      "end_to_end_python_s": 1.1672356219999926,
+      "rows": 132
+    },
+    {
+      "candidate": "both",
+      "repetition": 0,
+      "policy": "exact_task_cache",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        },
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.630555500043556,
+      "isolated_execution_seconds": 1.4157190030000066,
+      "decision": "full_oggm",
+      "rounding_bound": null,
+      "end_to_end_python_s": 1.2628624309999879,
+      "rows": 132
+    },
+    {
+      "candidate": "both",
+      "repetition": 0,
+      "policy": "precision_batch",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 4.420076038513798e-08,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        },
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.6590352000202984,
+      "isolated_execution_seconds": 1.3944700790000013,
+      "decision": "precision_batch",
+      "profiles": [
+        {
+          "rounding_bound": 4.5e-08,
+          "recomputed": false
+        },
+        {
+          "rounding_bound": 1.4191200000000002,
+          "recomputed": true
+        }
+      ],
+      "end_to_end_python_s": 1.2245655870000007
+    },
+    {
+      "candidate": "substitute_informative",
+      "repetition": 1,
+      "policy": "direct_convert",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 4.420076038513798e-08,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 0.9221202000044286,
+      "isolated_execution_seconds": 0.6824749870000062,
+      "decision": "local_unit_conversion",
+      "rounding_bound": 4.5e-08,
+      "end_to_end_python_s": 0.5936985790000051,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_informative",
+      "repetition": 1,
+      "policy": "precision_gate",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 4.420076038513798e-08,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 0.8655739000532776,
+      "isolated_execution_seconds": 0.6690716400000127,
+      "decision": "local_unit_conversion",
+      "rounding_bound": 4.5e-08,
+      "end_to_end_python_s": 0.5830600090000075,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_informative",
+      "repetition": 1,
+      "policy": "complete",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.621367200044915,
+      "isolated_execution_seconds": 1.408621304999997,
+      "decision": "full_oggm",
+      "rounding_bound": null,
+      "end_to_end_python_s": 1.1880722259999885,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_placebo",
+      "repetition": 1,
+      "policy": "precision_gate",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.630752500030212,
+      "isolated_execution_seconds": 1.3860218960000026,
+      "decision": "full_oggm_fallback",
+      "rounding_bound": 1.4191200000000002,
+      "end_to_end_python_s": 1.2277973389999914,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_placebo",
+      "repetition": 1,
+      "policy": "complete",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.5525819000322372,
+      "isolated_execution_seconds": 1.3439546820000032,
+      "decision": "full_oggm",
+      "rounding_bound": null,
+      "end_to_end_python_s": 1.1781477220000056,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_placebo",
+      "repetition": 1,
+      "policy": "direct_convert",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 0,
+          "numeric_success": 0,
+          "max_abs_mb_error_mmwe_per_year": 1.4051664094063199,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 0.8894191000144929,
+      "isolated_execution_seconds": 0.6440286710000009,
+      "decision": "local_unit_conversion",
+      "rounding_bound": 1.4191200000000002,
+      "end_to_end_python_s": 0.5465535269999862,
+      "rows": 132
+    },
+    {
+      "candidate": "both",
+      "repetition": 1,
+      "policy": "precision_batch",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 4.420076038513798e-08,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        },
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.6928151999600232,
+      "isolated_execution_seconds": 1.4579759209999992,
+      "decision": "precision_batch",
+      "profiles": [
+        {
+          "rounding_bound": 4.5e-08,
+          "recomputed": false
+        },
+        {
+          "rounding_bound": 1.4191200000000002,
+          "recomputed": true
+        }
+      ],
+      "end_to_end_python_s": 1.2746154310000009
+    },
+    {
+      "candidate": "both",
+      "repetition": 1,
+      "policy": "exact_task_cache",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        },
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.6593880999134853,
+      "isolated_execution_seconds": 1.4539116199999995,
+      "decision": "full_oggm",
+      "rounding_bound": null,
+      "end_to_end_python_s": 1.2513159189999925,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_informative",
+      "repetition": 2,
+      "policy": "precision_gate",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 4.420076038513798e-08,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 0.863655099994503,
+      "isolated_execution_seconds": 0.659989625999998,
+      "decision": "local_unit_conversion",
+      "rounding_bound": 4.5e-08,
+      "end_to_end_python_s": 0.5687206819999915,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_informative",
+      "repetition": 2,
+      "policy": "complete",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.6611933999229223,
+      "isolated_execution_seconds": 1.4466759160000038,
+      "decision": "full_oggm",
+      "rounding_bound": null,
+      "end_to_end_python_s": 1.2667598270000013,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_informative",
+      "repetition": 2,
+      "policy": "direct_convert",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 4.420076038513798e-08,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 0.869110899977386,
+      "isolated_execution_seconds": 0.6223767629999912,
+      "decision": "local_unit_conversion",
+      "rounding_bound": 4.5e-08,
+      "end_to_end_python_s": 0.525892798000001,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_placebo",
+      "repetition": 2,
+      "policy": "complete",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.5142877999460325,
+      "isolated_execution_seconds": 1.311479638999998,
+      "decision": "full_oggm",
+      "rounding_bound": null,
+      "end_to_end_python_s": 1.1571627759999927,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_placebo",
+      "repetition": 2,
+      "policy": "direct_convert",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 0,
+          "numeric_success": 0,
+          "max_abs_mb_error_mmwe_per_year": 1.4051664094063199,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 0.9324040000792593,
+      "isolated_execution_seconds": 0.7302726470000067,
+      "decision": "local_unit_conversion",
+      "rounding_bound": 1.4191200000000002,
+      "end_to_end_python_s": 0.5987125219999996,
+      "rows": 132
+    },
+    {
+      "candidate": "substitute_placebo",
+      "repetition": 2,
+      "policy": "precision_gate",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.598809799994342,
+      "isolated_execution_seconds": 1.3804155750000007,
+      "decision": "full_oggm_fallback",
+      "rounding_bound": 1.4191200000000002,
+      "end_to_end_python_s": 1.2193659940000003,
+      "rows": 132
+    },
+    {
+      "candidate": "both",
+      "repetition": 2,
+      "policy": "exact_task_cache",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        },
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.5669700000435114,
+      "isolated_execution_seconds": 1.3654528369999923,
+      "decision": "full_oggm",
+      "rounding_bound": null,
+      "end_to_end_python_s": 1.1985536960000047,
+      "rows": 132
+    },
+    {
+      "candidate": "both",
+      "repetition": 2,
+      "policy": "precision_batch",
+      "private_endpoint": [
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 4.420076038513798e-08,
+          "max_abs_height_error_m": 5.002220859751105e-11,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        },
+        {
+          "evaluation_valid": true,
+          "basic_ok": true,
+          "rows": 132,
+          "years": [
+            2005,
+            2010
+          ],
+          "task_success": 1,
+          "numeric_success": 1,
+          "max_abs_mb_error_mmwe_per_year": 0.0,
+          "max_abs_height_error_m": 0.0,
+          "image_nonblank": true,
+          "scope": "Both fixed-geometry profiles; original SAB image similarity and empirical glacier forecast accuracy not measured"
+        }
+      ],
+      "dispatch_seconds": 1.7103955999482423,
+      "isolated_execution_seconds": 1.5060455500000103,
+      "decision": "precision_batch",
+      "profiles": [
+        {
+          "rounding_bound": 4.5e-08,
+          "recomputed": false
+        },
+        {
+          "rounding_bound": 1.4191200000000002,
+          "recomputed": true
+        }
+      ],
+      "end_to_end_python_s": 1.3358401099999924
+    }
+  ]
+}

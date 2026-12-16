@@ -1,0 +1,113 @@
+{
+  "population": {
+    "replacement_cells": 44,
+    "states": 22,
+    "tasks": 9,
+    "repositories": 5,
+    "unique_arm_cells": 66,
+    "run_observations": 277,
+    "failed_parent_cells_separate": 29,
+    "partial_coverage_success_parent_cells_separate": 6
+  },
+  "point_results": {
+    "task": {
+      "B0_stage_binomial": {
+        "task_balanced_delta_RMSE": 0.2570804902411181,
+        "task_balanced_Bernoulli_NLL": 0.6245568781161105
+      },
+      "B1_proxy_additive": {
+        "task_balanced_delta_RMSE": 0.2583993935075815,
+        "task_balanced_Bernoulli_NLL": 0.6598141070819628
+      },
+      "B2_proxy_interaction": {
+        "task_balanced_delta_RMSE": 0.2719283612028523,
+        "task_balanced_Bernoulli_NLL": 0.6741792204227749
+      },
+      "B3_partial_pooling": {
+        "task_balanced_delta_RMSE": 0.27221841786281004,
+        "task_balanced_Bernoulli_NLL": 0.6383086644686499
+      }
+    },
+    "repository": {
+      "B0_stage_binomial": {
+        "task_balanced_delta_RMSE": 0.2664137295332018,
+        "task_balanced_Bernoulli_NLL": 0.6072588500340322
+      },
+      "B1_proxy_additive": {
+        "task_balanced_delta_RMSE": 0.2687165076316966,
+        "task_balanced_Bernoulli_NLL": 0.6232278205634125
+      },
+      "B2_proxy_interaction": {
+        "task_balanced_delta_RMSE": 0.2727835822660689,
+        "task_balanced_Bernoulli_NLL": 0.6328666240971255
+      },
+      "B3_partial_pooling": {
+        "task_balanced_delta_RMSE": 0.27525241510789905,
+        "task_balanced_Bernoulli_NLL": 0.6109166306617091
+      }
+    }
+  },
+  "task_run_bootstrap_RMSE_difference_from_stage": {
+    "B1_proxy_additive": {
+      "median": -0.0014915255739753608,
+      "percentile_95": [
+        -0.026412182087805863,
+        0.022977820162862993
+      ]
+    },
+    "B2_proxy_interaction": {
+      "median": 0.024747619956664246,
+      "percentile_95": [
+        -0.04018748481586999,
+        0.0926294641546608
+      ]
+    },
+    "B3_partial_pooling": {
+      "median": 0.026719330765641147,
+      "percentile_95": [
+        -0.04345780925037681,
+        0.09589732857414854
+      ]
+    }
+  },
+  "Jeffreys_label_sensitivity": {
+    "B0_stage_binomial": {
+      "median_RMSE": 0.31506758255988443,
+      "label_uncertainty_percentile_95": [
+        0.25013952648026394,
+        0.3940025600880158
+      ],
+      "scope": "Conditional label-posterior sensitivity, not population confidence or a refit posterior"
+    },
+    "B1_proxy_additive": {
+      "median_RMSE": 0.3159829745068897,
+      "label_uncertainty_percentile_95": [
+        0.2507476528611019,
+        0.3949841428269342
+      ],
+      "scope": "Conditional label-posterior sensitivity, not population confidence or a refit posterior"
+    },
+    "B2_proxy_interaction": {
+      "median_RMSE": 0.32804114488270375,
+      "label_uncertainty_percentile_95": [
+        0.26347868762755927,
+        0.40412603876942155
+      ],
+      "scope": "Conditional label-posterior sensitivity, not population confidence or a refit posterior"
+    },
+    "B3_partial_pooling": {
+      "median_RMSE": 0.3284788578968555,
+      "label_uncertainty_percentile_95": [
+        0.26328592418703334,
+        0.40461914511553265
+      ],
+      "scope": "Conditional label-posterior sensitivity, not population confidence or a refit posterior"
+    }
+  },
+  "bootstrap_repetitions": 200,
+  "elapsed_s": 114.07799999997951,
+  "inference_scope": "Selected recovered historical tasks, empirical run distributions, and retrospective annotations. Boundary arm counts do not vary in empirical run bootstrap; Jeffreys sensitivity is separate.",
+  "measured_verifier_vs_difficulty_claim_tested": false,
+  "new_generations": 0,
+  "billing_queries": 0
+}

@@ -1,0 +1,139 @@
+{
+  "raw_classroom_rows": 2029,
+  "base_eligible_rows": 2019,
+  "fits": [
+    {
+      "outcome": "avgverb",
+      "specification": "linear",
+      "sample_size": 2019,
+      "schools": 1002,
+      "estimate": -0.27701974220721115,
+      "clustered_se": 0.07594303057086524,
+      "lower": -0.4260455386066879,
+      "upper": -0.1279939458077344
+    },
+    {
+      "outcome": "avgverb",
+      "specification": "quadratic",
+      "sample_size": 2019,
+      "schools": 1002,
+      "estimate": -0.2631278056143211,
+      "clustered_se": 0.09385593304773644,
+      "lower": -0.44730474804227893,
+      "upper": -0.07895086318636321
+    },
+    {
+      "outcome": "avgverb",
+      "specification": "piecewise",
+      "sample_size": 1961,
+      "schools": 990,
+      "estimate": -0.28604202999712364,
+      "clustered_se": 0.09665092633995458,
+      "lower": -0.4757064762185145,
+      "upper": -0.0963775837757328
+    },
+    {
+      "outcome": "avgmath",
+      "specification": "linear",
+      "sample_size": 2018,
+      "schools": 1001,
+      "estimate": -0.23114835131594838,
+      "clustered_se": 0.0986029461719415,
+      "lower": -0.42464076607377177,
+      "upper": -0.037655936558124964
+    },
+    {
+      "outcome": "avgmath",
+      "specification": "quadratic",
+      "sample_size": 2018,
+      "schools": 1001,
+      "estimate": -0.2644218158375829,
+      "clustered_se": 0.12327800680634546,
+      "lower": -0.5063350664000584,
+      "upper": -0.02250856527510736
+    },
+    {
+      "outcome": "avgmath",
+      "specification": "piecewise",
+      "sample_size": 1960,
+      "schools": 989,
+      "estimate": -0.2981383581812693,
+      "clustered_se": 0.12761714512085473,
+      "lower": -0.5485701552845648,
+      "upper": -0.04770656107797383
+    }
+  ],
+  "piecewise_without_ses": [
+    {
+      "outcome": "avgverb",
+      "specification": "piecewise_without_ses",
+      "sample_size": 1961,
+      "schools": 990,
+      "estimate": -0.18986369800915678,
+      "clustered_se": 0.12174299113875046,
+      "lower": -0.42876794724987494,
+      "upper": 0.04904055123156137
+    },
+    {
+      "outcome": "avgmath",
+      "specification": "piecewise_without_ses",
+      "sample_size": 1960,
+      "schools": 989,
+      "estimate": -0.20533013095844235,
+      "clustered_se": 0.14499419128612828,
+      "lower": -0.48986208674649157,
+      "upper": 0.07920182482960683
+    }
+  ],
+  "public_appendix_sha256": "8490011ab83fa2f9c46ab89bf9841fdf8cd7c5af486672c5d19529c57491eb2f",
+  "piecewise_published_table_comparison": {
+    "avgverb": {
+      "with_ses": {
+        "matches_public_a4_at_reported_precision": false,
+        "interval_excludes_zero": true
+      },
+      "without_ses": {
+        "matches_public_a4_at_reported_precision": true,
+        "interval_excludes_zero": false
+      }
+    },
+    "avgmath": {
+      "with_ses": {
+        "matches_public_a4_at_reported_precision": false,
+        "interval_excludes_zero": true
+      },
+      "without_ses": {
+        "matches_public_a4_at_reported_precision": true,
+        "interval_excludes_zero": false
+      }
+    }
+  },
+  "max_independent_absolute_differences": {
+    "estimate": 7.853440120442201e-13,
+    "clustered_se": 2.325917236589703e-14,
+    "lower": 8.175682353339653e-13,
+    "upper": 7.530642776032437e-13
+  },
+  "exact_sample_membership_agreement": true,
+  "conclusions": {
+    "avgmath": {
+      "coefficients_all_negative": true,
+      "interval_excludes_zero": {
+        "linear": true,
+        "quadratic": true,
+        "piecewise": true
+      }
+    },
+    "avgverb": {
+      "coefficients_all_negative": true,
+      "interval_excludes_zero": {
+        "linear": true,
+        "quadratic": true,
+        "piecewise": true
+      }
+    }
+  },
+  "data_read_to_direct_fit_seconds": 0.03022909990977496,
+  "new_model_requests": 0,
+  "decision": "Retain as a deterministic control. The locked grid is fully verified. The two independently verified public-source variants explain the different interval conclusions without model inference."
+}

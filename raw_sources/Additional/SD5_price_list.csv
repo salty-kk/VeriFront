@@ -1,0 +1,4 @@
+﻿model,provider,input_usd_per_1m,output_usd_per_1m,price_source_date,source_url
+gpt-5.5,OpenAI API,5.0,30.0,2026-12-11,https://developers.openai.com/api/docs/models/gpt-5.5
+gpt-5.4-mini,OpenAI API,0.75,4.5,2026-12-11,https://developers.openai.com/api/docs/models/gpt-5.4-mini
+deepseek-v3.2,Vercel AI Gateway,0.26,0.38,2026-12-11,https://vercel.com/ai-gateway/models/deepseek/deepseek-v3.2

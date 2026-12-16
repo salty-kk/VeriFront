@@ -1,0 +1,362 @@
+{
+  "total_original_12_month_cohort": 735,
+  "fixed_earlier_labels": 12,
+  "figure_8_archive_records": [
+    {
+      "study": "EV8Q8FDG",
+      "model_id": "5",
+      "outcome": "log_q_rgdp",
+      "raw_rate_at_impact": "0.993613876052005",
+      "standardized_rate_at_month_12": "0.639085771338219",
+      "scope_label": "hike_only",
+      "observed_impact_sign": "positive",
+      "later_standardized_sign": "positive",
+      "gdp_pct_at_month_12": "0.678591932814046"
+    },
+    {
+      "study": "EV8Q8FDG",
+      "model_id": "6",
+      "outcome": "log_q_rgdp",
+      "raw_rate_at_impact": "1.05723370429253",
+      "standardized_rate_at_month_12": "0.29612074084894",
+      "scope_label": "cut_only",
+      "observed_impact_sign": "positive",
+      "later_standardized_sign": "positive",
+      "gdp_pct_at_month_12": "-1.5481156517206"
+    }
+  ],
+  "archived_values_independently_linked": [
+    {
+      "key": "EV8Q8FDG",
+      "model_id": "5",
+      "outcome_var": "rate",
+      "period": "4",
+      "period.month": "12",
+      "mean.effect.raw": "0.639085771338219",
+      "mean.effect": "0.639085771338219",
+      "figure": "8",
+      "page": "536",
+      "hike": "1",
+      "cut": "0",
+      "model_notes": "note to model 6: results are for expansionary monetary policy shocks only; however, the note to the figure says that the IRF was multiplied by (-1), i.e. shows the impact of an increase in the interest rate",
+      "digitized_value": 0.6390857713382188,
+      "abs_error": 2.220446049250313e-16,
+      "raw_csv_sha256": "c03b15b2d7e5470b91951d0b805c36f19323cef93a897ca91a92caac46db1d5c"
+    },
+    {
+      "key": "EV8Q8FDG",
+      "model_id": "5",
+      "outcome_var": "rate",
+      "period": "0",
+      "period.month": "0",
+      "mean.effect.raw": "0.993613876052005",
+      "mean.effect": "0.993613876052005",
+      "figure": "8",
+      "page": "536",
+      "hike": "1",
+      "cut": "0",
+      "model_notes": "note to model 6: results are for expansionary monetary policy shocks only; however, the note to the figure says that the IRF was multiplied by (-1), i.e. shows the impact of an increase in the interest rate",
+      "digitized_value": 0.9936138760520048,
+      "abs_error": 2.220446049250313e-16,
+      "raw_csv_sha256": "c03b15b2d7e5470b91951d0b805c36f19323cef93a897ca91a92caac46db1d5c"
+    },
+    {
+      "key": "EV8Q8FDG",
+      "model_id": "5",
+      "outcome_var": "log_q_rgdp",
+      "period": "0",
+      "period.month": "0",
+      "mean.effect.raw": "0.00443063985235639",
+      "mean.effect": "0.443063985235639",
+      "figure": "8",
+      "page": "536",
+      "hike": "1",
+      "cut": "0",
+      "model_notes": "note to model 6: results are for expansionary monetary policy shocks only; however, the note to the figure says that the IRF was multiplied by (-1), i.e. shows the impact of an increase in the interest rate",
+      "digitized_value": 0.004430639852356394,
+      "abs_error": 4.336808689942018e-18,
+      "raw_csv_sha256": "f2eb2f83eead6c7583cded64374dd2d6d798d987d2d4933fcf2b576e5628587d"
+    },
+    {
+      "key": "EV8Q8FDG",
+      "model_id": "5",
+      "outcome_var": "log_q_rgdp",
+      "period": "4",
+      "period.month": "12",
+      "mean.effect.raw": "0.00678591932814046",
+      "mean.effect": "0.678591932814046",
+      "figure": "8",
+      "page": "536",
+      "hike": "1",
+      "cut": "0",
+      "model_notes": "note to model 6: results are for expansionary monetary policy shocks only; however, the note to the figure says that the IRF was multiplied by (-1), i.e. shows the impact of an increase in the interest rate",
+      "digitized_value": 0.006785919328140464,
+      "abs_error": 4.336808689942018e-18,
+      "raw_csv_sha256": "f2eb2f83eead6c7583cded64374dd2d6d798d987d2d4933fcf2b576e5628587d"
+    },
+    {
+      "key": "EV8Q8FDG",
+      "model_id": "6",
+      "outcome_var": "rate",
+      "period": "0",
+      "period.month": "0",
+      "mean.effect.raw": "1.05723370429253",
+      "mean.effect": "1.05723370429253",
+      "figure": "8",
+      "page": "536",
+      "hike": "0",
+      "cut": "1",
+      "model_notes": "note to model 6: results are for expansionary monetary policy shocks only; however, the note to the figure says that the IRF was multiplied by (-1), i.e. shows the impact of an increase in the interest rate",
+      "digitized_value": 1.0572337042925284,
+      "abs_error": 1.5543122344752192e-15,
+      "raw_csv_sha256": "cce87b10b082d1986b12c3c16a05942456acda95f3b50266e8fc96b8b487e98b"
+    },
+    {
+      "key": "EV8Q8FDG",
+      "model_id": "6",
+      "outcome_var": "rate",
+      "period": "4",
+      "period.month": "12",
+      "mean.effect.raw": "0.29612074084894",
+      "mean.effect": "0.29612074084894",
+      "figure": "8",
+      "page": "536",
+      "hike": "0",
+      "cut": "1",
+      "model_notes": "note to model 6: results are for expansionary monetary policy shocks only; however, the note to the figure says that the IRF was multiplied by (-1), i.e. shows the impact of an increase in the interest rate",
+      "digitized_value": 0.2961207408489397,
+      "abs_error": 3.3306690738754696e-16,
+      "raw_csv_sha256": "cce87b10b082d1986b12c3c16a05942456acda95f3b50266e8fc96b8b487e98b"
+    },
+    {
+      "key": "EV8Q8FDG",
+      "model_id": "6",
+      "outcome_var": "log_q_rgdp",
+      "period": "4",
+      "period.month": "12",
+      "mean.effect.raw": "-0.015481156517206",
+      "mean.effect": "-1.5481156517206",
+      "figure": "8",
+      "page": "536",
+      "hike": "0",
+      "cut": "1",
+      "model_notes": "note to model 6: results are for expansionary monetary policy shocks only; however, the note to the figure says that the IRF was multiplied by (-1), i.e. shows the impact of an increase in the interest rate",
+      "digitized_value": -0.015481156517205968,
+      "abs_error": 3.122502256758253e-17,
+      "raw_csv_sha256": "6790050b21fb3e28da989cdba072b2c53cb3f98653a12d760c1684d8eecf6827"
+    },
+    {
+      "key": "EV8Q8FDG",
+      "model_id": "6",
+      "outcome_var": "log_q_rgdp",
+      "period": "0",
+      "period.month": "0",
+      "mean.effect.raw": "-0.00471908571998304",
+      "mean.effect": "-0.471908571998304",
+      "figure": "8",
+      "page": "536",
+      "hike": "0",
+      "cut": "1",
+      "model_notes": "note to model 6: results are for expansionary monetary policy shocks only; however, the note to the figure says that the IRF was multiplied by (-1), i.e. shows the impact of an increase in the interest rate",
+      "digitized_value": -0.004719085719983043,
+      "abs_error": 3.469446951953614e-18,
+      "raw_csv_sha256": "6790050b21fb3e28da989cdba072b2c53cb3f98653a12d760c1684d8eecf6827"
+    }
+  ],
+  "image_evidence": {
+    "5_rate.png": {
+      "dimensions": [
+        324,
+        193
+      ],
+      "sha256": "af2e712fb8b83f13c52f65f6f8a1c9e5d9d14d3a67e9cfbfe41ef4f1ee812885"
+    },
+    "5_log_q_rgdp.png": {
+      "dimensions": [
+        338,
+        191
+      ],
+      "sha256": "b98b7ce68869b87ec02acb5f4398f720824c3265c55ae3920c5f3c24ae42f75a"
+    },
+    "6_rate.png": {
+      "dimensions": [
+        331,
+        193
+      ],
+      "sha256": "b3b41c772fda593f916f60dad7b4cf42baa960646fbedc6eb49ae3fd6c45e2d7"
+    },
+    "6_log_q_rgdp.png": {
+      "dimensions": [
+        347,
+        196
+      ],
+      "sha256": "cf3242227ccd32920fc92c234c6ab8e1e40d247d094f8032196b8d45786de5d3"
+    }
+  },
+  "digitization_project_embedded_crop_dimensions": [
+    347,
+    196
+  ],
+  "archive_note_scope_audit": [
+    {
+      "note": "note to model 6: results are for expansionary monetary policy shocks only; however, the note to the figure says that the IRF was multiplied by (-1), i.e. shows the impact of an increase in the interest rate",
+      "explicit_model": "6",
+      "carried_by_models": [
+        "5",
+        "6"
+      ],
+      "off_target_models": [
+        "5"
+      ]
+    }
+  ],
+  "sources": {
+    "publisher": "https://doi.org/10.1111/obes.12475",
+    "digitization": "https://github.com/META-CMP/data/tree/main/data/effect_sizes/IRFs/EV8Q8FDG"
+  },
+  "primary_source_status": "Publisher abstract accessible; Figure 8 caption not obtained. Archived image crops lack the caption. The shared archival note supports, but does not independently attest, the native shock orientation.",
+  "scientific_comparison": {
+    "completions": [
+      {
+        "directions": {
+          "EV8Q8FDG/5": "tightening",
+          "EV8Q8FDG/6": "tightening"
+        },
+        "groups": {
+          "easing": {
+            "rows": 11,
+            "studies": 2,
+            "study_weighted_GDP_pct": -0.22091629424723364
+          },
+          "tightening": {
+            "rows": 3,
+            "studies": 2,
+            "study_weighted_GDP_pct": -0.43761515080094004
+          }
+        }
+      },
+      {
+        "directions": {
+          "EV8Q8FDG/5": "tightening",
+          "EV8Q8FDG/6": "easing"
+        },
+        "groups": {
+          "easing": {
+            "rows": 12,
+            "studies": 3,
+            "study_weighted_GDP_pct": -0.6633160800716891
+          },
+          "tightening": {
+            "rows": 2,
+            "studies": 2,
+            "study_weighted_GDP_pct": 0.11906174533272149
+          }
+        }
+      },
+      {
+        "directions": {
+          "EV8Q8FDG/5": "easing",
+          "EV8Q8FDG/6": "tightening"
+        },
+        "groups": {
+          "easing": {
+            "rows": 12,
+            "studies": 3,
+            "study_weighted_GDP_pct": 0.07891978143985956
+          },
+          "tightening": {
+            "rows": 2,
+            "studies": 2,
+            "study_weighted_GDP_pct": -0.9942920469346015
+          }
+        }
+      },
+      {
+        "directions": {
+          "EV8Q8FDG/5": "easing",
+          "EV8Q8FDG/6": "easing"
+        },
+        "groups": {
+          "easing": {
+            "rows": 13,
+            "studies": 3,
+            "study_weighted_GDP_pct": -0.29219814931591476
+          },
+          "tightening": {
+            "rows": 1,
+            "studies": 1,
+            "study_weighted_GDP_pct": -0.440468442148603
+          }
+        }
+      }
+    ],
+    "bounds": {
+      "tightening": {
+        "min": -0.9942920469346015,
+        "max": 0.11906174533272149
+      },
+      "easing": {
+        "min": -0.6633160800716891,
+        "max": 0.07891978143985956
+      }
+    },
+    "control_outcomes": {
+      "use_displayed_impact_sign_for_two_unresolved": {
+        "directions": {
+          "EV8Q8FDG/5": "tightening",
+          "EV8Q8FDG/6": "tightening"
+        },
+        "groups": {
+          "easing": {
+            "rows": 11,
+            "studies": 2,
+            "study_weighted_GDP_pct": -0.22091629424723364
+          },
+          "tightening": {
+            "rows": 3,
+            "studies": 2,
+            "study_weighted_GDP_pct": -0.43761515080094004
+          }
+        }
+      },
+      "use_meta_archive_direction_tags_for_two_unresolved": {
+        "directions": {
+          "EV8Q8FDG/5": "tightening",
+          "EV8Q8FDG/6": "easing"
+        },
+        "groups": {
+          "easing": {
+            "rows": 12,
+            "studies": 3,
+            "study_weighted_GDP_pct": -0.6633160800716891
+          },
+          "tightening": {
+            "rows": 2,
+            "studies": 2,
+            "study_weighted_GDP_pct": 0.11906174533272149
+          }
+        }
+      },
+      "abstain_on_both_until_primary_evidence": {
+        "directions": {
+          "EV8Q8FDG/5": "unknown",
+          "EV8Q8FDG/6": "unknown"
+        },
+        "groups": {
+          "easing": {
+            "rows": 11,
+            "studies": 2,
+            "study_weighted_GDP_pct": -0.22091629424723364
+          },
+          "tightening": {
+            "rows": 1,
+            "studies": 1,
+            "study_weighted_GDP_pct": -0.440468442148603
+          }
+        }
+      }
+    }
+  },
+  "result_use": "Bound applies to the 14-record three-source development panel and archive-normalized GDP values only.",
+  "new_model_requests": 0
+}

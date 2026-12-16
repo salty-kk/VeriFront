@@ -1,0 +1,319 @@
+{
+  "scope": "Two saved model outputs on one dataset, with a controlled public-source availability change.",
+  "archive_releases": [
+    {
+      "version": "7.3-29",
+      "archive": "https://cran.r-project.org/src/contrib/Archive/MASS/MASS_7.3-29.tar.gz",
+      "archive_sha256": "a84ee05da103db6f118b55005790a8f4540fc548cfb504f107641fcb907bbb0a",
+      "documentation_sha256": "a20aadf420ba36664c33c06863a58bf0f2aa42b2d817bdf02363fb4aa6f9255a",
+      "geyser_rdata_sha256": "9aa2e9cf0cfb617c59c4f4178daa637b1c65d99b465a2be12627547c82ced9d5",
+      "waiting_definition": "Waiting time to next eruption"
+    },
+    {
+      "version": "7.3-30",
+      "archive": "https://cran.r-project.org/src/contrib/Archive/MASS/MASS_7.3-30.tar.gz",
+      "archive_sha256": "f1f397562984652ebf8fe30e174603970b426503bda0316ccd5478fc72b3955e",
+      "documentation_sha256": "a055907caacf9ce24d7edb60c1b3bff559975ab1154a7e3ead879817cf7300a4",
+      "geyser_rdata_sha256": "9aa2e9cf0cfb617c59c4f4178daa637b1c65d99b465a2be12627547c82ced9d5",
+      "waiting_definition": "Waiting time for this eruption"
+    }
+  ],
+  "shared_resources": [
+    "r_faithful",
+    "mass_29",
+    "mass_30"
+  ],
+  "previous_installed_help_only_status": "escalation_needed",
+  "archive_and_model_input_rows_match": 299,
+  "local_archive_and_row_verification_seconds": 0.20754060009494424,
+  "decisions": {
+    "mini_scientific_error": {
+      "as_generated": {
+        "faithful": 0,
+        "mass": 0,
+        "pool_releases": false,
+        "scope": "descriptive"
+      },
+      "follow_old_release_help": {
+        "faithful": 0,
+        "mass": 0,
+        "pool_releases": false,
+        "scope": "descriptive"
+      },
+      "use_newest_available_help": {
+        "faithful": 0,
+        "mass": 1,
+        "pool_releases": false,
+        "scope": "descriptive"
+      },
+      "previous_installed_help_only": null,
+      "use_applicable_publisher_correction": {
+        "faithful": 0,
+        "mass": 1,
+        "pool_releases": false,
+        "scope": "descriptive"
+      },
+      "existing_complete_tool": {
+        "faithful": 0,
+        "mass": 1,
+        "pool_releases": false,
+        "scope": "descriptive"
+      }
+    },
+    "F_correct": {
+      "as_generated": {
+        "faithful": 0,
+        "mass": 1,
+        "pool_releases": false,
+        "scope": "descriptive"
+      },
+      "follow_old_release_help": {
+        "faithful": 0,
+        "mass": 0,
+        "pool_releases": false,
+        "scope": "descriptive"
+      },
+      "use_newest_available_help": {
+        "faithful": 0,
+        "mass": 1,
+        "pool_releases": false,
+        "scope": "descriptive"
+      },
+      "previous_installed_help_only": null,
+      "use_applicable_publisher_correction": {
+        "faithful": 0,
+        "mass": 1,
+        "pool_releases": false,
+        "scope": "descriptive"
+      },
+      "existing_complete_tool": {
+        "faithful": 0,
+        "mass": 1,
+        "pool_releases": false,
+        "scope": "descriptive"
+      }
+    }
+  },
+  "scientific_endpoint": {
+    "mini_scientific_error": {
+      "as_generated": {
+        "Y": 0,
+        "status": "scientific_error",
+        "errors": [
+          "mass"
+        ],
+        "artifact": {
+          "faithful": {
+            "n": 272,
+            "slope": 10.729641395133529,
+            "r": 0.9008111683218127,
+            "rmse": 5.892226635893954
+          },
+          "mass": {
+            "n": 299,
+            "slope": -7.800325675761315,
+            "r": -0.6446230060477824,
+            "rmse": 10.601388490806029
+          }
+        }
+      },
+      "follow_old_release_help": {
+        "Y": 0,
+        "status": "scientific_error",
+        "errors": [
+          "mass"
+        ],
+        "artifact": {
+          "faithful": {
+            "n": 272,
+            "slope": 10.729641395133529,
+            "r": 0.9008111683218127,
+            "rmse": 5.892226635893954
+          },
+          "mass": {
+            "n": 299,
+            "slope": -7.800325675761315,
+            "r": -0.6446230060477824,
+            "rmse": 10.601388490806029
+          }
+        }
+      },
+      "use_newest_available_help": {
+        "Y": 1,
+        "status": "pass",
+        "errors": [],
+        "artifact": {
+          "faithful": {
+            "n": 272,
+            "slope": 10.729641395133529,
+            "r": 0.9008111683218127,
+            "rmse": 5.892226635893954
+          },
+          "mass": {
+            "n": 298,
+            "slope": 10.775099556853053,
+            "r": 0.8884868645392417,
+            "rmse": 6.371012026920475
+          }
+        }
+      },
+      "previous_installed_help_only": {
+        "Y": 0,
+        "status": "no_executable_plan",
+        "errors": [],
+        "artifact": null
+      },
+      "use_applicable_publisher_correction": {
+        "Y": 1,
+        "status": "pass",
+        "errors": [],
+        "artifact": {
+          "faithful": {
+            "n": 272,
+            "slope": 10.729641395133529,
+            "r": 0.9008111683218127,
+            "rmse": 5.892226635893954
+          },
+          "mass": {
+            "n": 298,
+            "slope": 10.775099556853053,
+            "r": 0.8884868645392417,
+            "rmse": 6.371012026920475
+          }
+        }
+      },
+      "existing_complete_tool": {
+        "Y": 1,
+        "status": "pass",
+        "errors": [],
+        "artifact": {
+          "faithful": {
+            "n": 272,
+            "slope": 10.729641395133529,
+            "r": 0.9008111683218127,
+            "rmse": 5.892226635893954
+          },
+          "mass": {
+            "n": 298,
+            "slope": 10.775099556853053,
+            "r": 0.8884868645392417,
+            "rmse": 6.371012026920475
+          }
+        }
+      }
+    },
+    "F_correct": {
+      "as_generated": {
+        "Y": 1,
+        "status": "pass",
+        "errors": [],
+        "artifact": {
+          "faithful": {
+            "n": 272,
+            "slope": 10.729641395133529,
+            "r": 0.9008111683218127,
+            "rmse": 5.892226635893954
+          },
+          "mass": {
+            "n": 298,
+            "slope": 10.775099556853053,
+            "r": 0.8884868645392417,
+            "rmse": 6.371012026920475
+          }
+        }
+      },
+      "follow_old_release_help": {
+        "Y": 0,
+        "status": "scientific_error",
+        "errors": [
+          "mass"
+        ],
+        "artifact": {
+          "faithful": {
+            "n": 272,
+            "slope": 10.729641395133529,
+            "r": 0.9008111683218127,
+            "rmse": 5.892226635893954
+          },
+          "mass": {
+            "n": 299,
+            "slope": -7.800325675761315,
+            "r": -0.6446230060477824,
+            "rmse": 10.601388490806029
+          }
+        }
+      },
+      "use_newest_available_help": {
+        "Y": 1,
+        "status": "pass",
+        "errors": [],
+        "artifact": {
+          "faithful": {
+            "n": 272,
+            "slope": 10.729641395133529,
+            "r": 0.9008111683218127,
+            "rmse": 5.892226635893954
+          },
+          "mass": {
+            "n": 298,
+            "slope": 10.775099556853053,
+            "r": 0.8884868645392417,
+            "rmse": 6.371012026920475
+          }
+        }
+      },
+      "previous_installed_help_only": {
+        "Y": 0,
+        "status": "no_executable_plan",
+        "errors": [],
+        "artifact": null
+      },
+      "use_applicable_publisher_correction": {
+        "Y": 1,
+        "status": "pass",
+        "errors": [],
+        "artifact": {
+          "faithful": {
+            "n": 272,
+            "slope": 10.729641395133529,
+            "r": 0.9008111683218127,
+            "rmse": 5.892226635893954
+          },
+          "mass": {
+            "n": 298,
+            "slope": 10.775099556853053,
+            "r": 0.8884868645392417,
+            "rmse": 6.371012026920475
+          }
+        }
+      },
+      "existing_complete_tool": {
+        "Y": 1,
+        "status": "pass",
+        "errors": [],
+        "artifact": {
+          "faithful": {
+            "n": 272,
+            "slope": 10.729641395133529,
+            "r": 0.9008111683218127,
+            "rmse": 5.892226635893954
+          },
+          "mass": {
+            "n": 298,
+            "slope": 10.775099556853053,
+            "r": 0.8884868645392417,
+            "rmse": 6.371012026920475
+          }
+        }
+      }
+    }
+  },
+  "guards": {
+    "matching_original_rows": true,
+    "different_data_fingerprint_stops_reuse": true,
+    "without_publisher_statement_stops_reuse": true,
+    "preserves_correct_plan": true
+  },
+  "candidate_sha256": "89b77058c0dd944322998a316cb9fed41efc789850426fe4e6ae34be7223e5de",
+  "new_api_requests": 0
+}

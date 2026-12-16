@@ -1,0 +1,406 @@
+{
+  "scope": "Retrospective saved development panel. Finite missing-cell bounds, not confidence intervals or deployment estimates.",
+  "first_step": {
+    "F": {
+      "total": 8,
+      "initial_correct": 6,
+      "scientific_errors": 0,
+      "interface_or_missing_artifact": 2,
+      "submission_ceiling_if_only_existing_scientific_plans_can_change": 6,
+      "initial_correct_plus_reexecuted_scientific_repairs": 6,
+      "delivery_failures_recovered_by_ordinary_review": 0,
+      "delivery_failures_recovered_by_diagnostic_review": 0
+    },
+    "mini": {
+      "total": 8,
+      "initial_correct": 4,
+      "scientific_errors": 2,
+      "interface_or_missing_artifact": 2,
+      "submission_ceiling_if_only_existing_scientific_plans_can_change": 6,
+      "initial_correct_plus_reexecuted_scientific_repairs": 6,
+      "delivery_failures_recovered_by_ordinary_review": 1,
+      "delivery_failures_recovered_by_diagnostic_review": 1
+    }
+  },
+  "first_step_with_interface_normalization_sensitivity": {
+    "F": {
+      "total": 8,
+      "initial_correct": 7,
+      "proven_interface_only_recoveries": 1,
+      "scientific_errors": 0,
+      "missing_artifact": 1,
+      "correct_after_also_reexecuting_scientific_repairs": 7
+    },
+    "mini": {
+      "total": 8,
+      "initial_correct": 4,
+      "proven_interface_only_recoveries": 0,
+      "scientific_errors": 2,
+      "missing_artifact": 2,
+      "correct_after_also_reexecuting_scientific_repairs": 6
+    }
+  },
+  "finite_panel_bounds": {
+    "delta_ordinary": {
+      "tasks": 8,
+      "observed_signed_sum": 0,
+      "unobserved_cells": 6,
+      "lower": "-3/8",
+      "upper": "3/8"
+    },
+    "delta_diagnostic": {
+      "tasks": 8,
+      "observed_signed_sum": 1,
+      "unobserved_cells": 6,
+      "lower": "-1/4",
+      "upper": "1/2"
+    },
+    "gamma_diagnostic_minus_ordinary": {
+      "tasks": 8,
+      "observed_signed_sum": 1,
+      "unobserved_cells": 12,
+      "lower": "-5/8",
+      "upper": "7/8"
+    }
+  },
+  "review_comparison": {
+    "frozen": {
+      "paired_summary": {
+        "first_steps": 16,
+        "observed_pairs": 10,
+        "unobserved_pairs": 6,
+        "ordinary_pass": 6,
+        "diagnostic_pass": 7,
+        "diagnostic_only": 1,
+        "ordinary_only": 0,
+        "both_pass": 6,
+        "both_fail": 3
+      },
+      "observed_complete_tasks": 5,
+      "observed_complete_task_contrasts": {
+        "delta_ordinary": "0",
+        "delta_diagnostic": "1/5",
+        "gamma_diagnostic_minus_ordinary": "1/5"
+      },
+      "finite_panel_bounds": {
+        "delta_ordinary": {
+          "tasks": 8,
+          "observed_signed_sum": 0,
+          "unobserved_cells": 6,
+          "lower": "-3/8",
+          "upper": "3/8"
+        },
+        "delta_diagnostic": {
+          "tasks": 8,
+          "observed_signed_sum": 1,
+          "unobserved_cells": 6,
+          "lower": "-1/4",
+          "upper": "1/2"
+        },
+        "gamma_diagnostic_minus_ordinary": {
+          "tasks": 8,
+          "observed_signed_sum": 1,
+          "unobserved_cells": 12,
+          "lower": "-5/8",
+          "upper": "7/8"
+        }
+      }
+    },
+    "interface_normalization_sensitivity": {
+      "paired_summary": {
+        "first_steps": 16,
+        "observed_pairs": 10,
+        "unobserved_pairs": 6,
+        "ordinary_pass": 7,
+        "diagnostic_pass": 8,
+        "diagnostic_only": 1,
+        "ordinary_only": 0,
+        "both_pass": 7,
+        "both_fail": 2
+      },
+      "observed_complete_tasks": 5,
+      "observed_complete_task_contrasts": {
+        "delta_ordinary": "-1/5",
+        "delta_diagnostic": "0",
+        "gamma_diagnostic_minus_ordinary": "1/5"
+      },
+      "finite_panel_bounds": {
+        "delta_ordinary": {
+          "tasks": 8,
+          "observed_signed_sum": -1,
+          "unobserved_cells": 6,
+          "lower": "-1/2",
+          "upper": "1/4"
+        },
+        "delta_diagnostic": {
+          "tasks": 8,
+          "observed_signed_sum": 0,
+          "unobserved_cells": 6,
+          "lower": "-3/8",
+          "upper": "3/8"
+        },
+        "gamma_diagnostic_minus_ordinary": {
+          "tasks": 8,
+          "observed_signed_sum": 1,
+          "unobserved_cells": 12,
+          "lower": "-5/8",
+          "upper": "7/8"
+        }
+      }
+    },
+    "changed_grades": [
+      {
+        "task": "meta_research",
+        "generator": "F",
+        "condition": "ordinary",
+        "frozen_Y": 0,
+        "normalized_Y": 1
+      },
+      {
+        "task": "meta_research",
+        "generator": "F",
+        "condition": "diagnostic",
+        "frozen_Y": 0,
+        "normalized_Y": 1
+      }
+    ],
+    "normalized_panel": [
+      {
+        "task": "meta_research",
+        "generator": "F",
+        "first_step_status": "interface_failure",
+        "review_available": true,
+        "review_file": "study_decision_factorial_20261113/live/summary.json",
+        "comparison_missing_reason": null,
+        "ordinary": 1,
+        "diagnostic": 1
+      },
+      {
+        "task": "meta_research",
+        "generator": "mini",
+        "first_step_status": "scientific_error",
+        "review_available": true,
+        "review_file": "study_decision_factorial_20261113/live/summary.json",
+        "comparison_missing_reason": null,
+        "ordinary": 1,
+        "diagnostic": 1
+      },
+      {
+        "task": "archaeology",
+        "generator": "F",
+        "first_step_status": "passed",
+        "review_available": false,
+        "review_file": null,
+        "comparison_missing_reason": "no_matched_feedback_generated",
+        "ordinary": null,
+        "diagnostic": null
+      },
+      {
+        "task": "archaeology",
+        "generator": "mini",
+        "first_step_status": "passed",
+        "review_available": false,
+        "review_file": null,
+        "comparison_missing_reason": "no_matched_feedback_generated",
+        "ordinary": null,
+        "diagnostic": null
+      },
+      {
+        "task": "policy_shock",
+        "generator": "F",
+        "first_step_status": "passed",
+        "review_available": false,
+        "review_file": null,
+        "comparison_missing_reason": "no_matched_feedback_generated",
+        "ordinary": null,
+        "diagnostic": null
+      },
+      {
+        "task": "policy_shock",
+        "generator": "mini",
+        "first_step_status": "passed",
+        "review_available": false,
+        "review_file": null,
+        "comparison_missing_reason": "no_matched_feedback_generated",
+        "ordinary": null,
+        "diagnostic": null
+      },
+      {
+        "task": "plant",
+        "generator": "F",
+        "first_step_status": "no_artifact",
+        "review_available": true,
+        "review_file": "plant_scientific_trial_20261118/live/summary.json",
+        "comparison_missing_reason": null,
+        "ordinary": 0,
+        "diagnostic": 0
+      },
+      {
+        "task": "plant",
+        "generator": "mini",
+        "first_step_status": "no_artifact",
+        "review_available": true,
+        "review_file": "plant_scientific_trial_20261118/live/summary.json",
+        "comparison_missing_reason": null,
+        "ordinary": 0,
+        "diagnostic": 0
+      },
+      {
+        "task": "nsw",
+        "generator": "F",
+        "first_step_status": "passed",
+        "review_available": true,
+        "review_file": "randomized_benchmark_factorial_20261119/unattempted_reviews/summary.json",
+        "comparison_missing_reason": null,
+        "ordinary": 1,
+        "diagnostic": 1
+      },
+      {
+        "task": "nsw",
+        "generator": "mini",
+        "first_step_status": "scientific_error",
+        "review_available": true,
+        "review_file": "randomized_benchmark_factorial_20261119/unattempted_reviews/summary.json",
+        "comparison_missing_reason": null,
+        "ordinary": 0,
+        "diagnostic": 1
+      },
+      {
+        "task": "admissions",
+        "generator": "F",
+        "first_step_status": "passed",
+        "review_available": true,
+        "review_file": "admissions_workflow_policy_20261119/live/summary.json",
+        "comparison_missing_reason": null,
+        "ordinary": 1,
+        "diagnostic": 1
+      },
+      {
+        "task": "admissions",
+        "generator": "mini",
+        "first_step_status": "no_artifact",
+        "review_available": true,
+        "review_file": "admissions_workflow_policy_20261119/live/summary.json",
+        "comparison_missing_reason": null,
+        "ordinary": 1,
+        "diagnostic": 1
+      },
+      {
+        "task": "nhefs",
+        "generator": "F",
+        "first_step_status": "passed",
+        "review_available": true,
+        "review_file": "nhefs_open_estimand_20261119/live/summary.json",
+        "comparison_missing_reason": null,
+        "ordinary": 1,
+        "diagnostic": 1
+      },
+      {
+        "task": "nhefs",
+        "generator": "mini",
+        "first_step_status": "passed",
+        "review_available": true,
+        "review_file": "nhefs_open_estimand_20261119/live/summary.json",
+        "comparison_missing_reason": null,
+        "ordinary": 1,
+        "diagnostic": 1
+      },
+      {
+        "task": "star",
+        "generator": "F",
+        "first_step_status": "passed",
+        "review_available": false,
+        "review_file": null,
+        "comparison_missing_reason": "no_matched_feedback_generated",
+        "ordinary": null,
+        "diagnostic": null
+      },
+      {
+        "task": "star",
+        "generator": "mini",
+        "first_step_status": "passed",
+        "review_available": false,
+        "review_file": null,
+        "comparison_missing_reason": "no_matched_feedback_generated",
+        "ordinary": null,
+        "diagnostic": null
+      }
+    ]
+  },
+  "fresh_same_endpoint_scientific_repairs": [
+    {
+      "case": "meta_research/mini",
+      "ordinary": 1,
+      "diagnostic": 1,
+      "deterministic": 1
+    },
+    {
+      "case": "nsw/mini",
+      "ordinary": 0,
+      "diagnostic": 1,
+      "deterministic": 1
+    }
+  ],
+  "separate_geyser_source_application_control": {
+    "case": "geyser/mini_terminal_phase_recheck",
+    "before": 0,
+    "after": 1,
+    "action": "repair",
+    "before_r_mass": -0.6446230060477824,
+    "after_r_mass": 0.8884868645392417,
+    "source_sha256": {
+      "scientific_source_lookup_20261119/terminal_phase_recheck/geyser/result.json": "89b77058c0dd944322998a316cb9fed41efc789850426fe4e6ae34be7223e5de",
+      "scientific_source_lookup_20261119/live/geyser/mini/selection.json": "fba92396881dc7056b1a887af05ad53d1a516831847255f2f50684dabce58093",
+      "scientific_source_lookup_20261119/corpus.json": "a270a85f6e6816d18ae3479e43c0ef141654b62919ec05619722a0bca0175731",
+      "scientific_unit_trial_20261119/private_reference.json": "bd5cb55fe1d7002451051b22264f9ef8a66a42810c5730253a8f9b8ead73fd4f"
+    }
+  },
+  "nsw_diagnostic_review_excess_ca_vs_direct_repair": "0.0991812500",
+  "nsw_mini_recorded_paths": {
+    "check_then_f_ordinary": {
+      "Y": 0,
+      "model_requests": 2,
+      "policy_CA": "0.1430471875"
+    },
+    "check_then_f_diagnostic": {
+      "Y": 1,
+      "model_requests": 2,
+      "policy_CA": "0.1213034375"
+    },
+    "verify_and_repair": {
+      "Y": 1,
+      "model_requests": 1,
+      "policy_CA": "0.0221221875"
+    },
+    "direct_deterministic_patch": {
+      "Y": 1,
+      "model_requests": 1,
+      "policy_CA": "0.0221221875"
+    },
+    "skip_model_complete_tool": {
+      "Y": 1,
+      "model_requests": 0,
+      "policy_CA": "0"
+    }
+  },
+  "input_sha256": {
+    "saved_scientific_error_replay_20261119/candidates.json": "86989258ac6f48a4b5528fcb40c4f730813aea1aeb8cc7b8355c98f5cb87a9f1",
+    "study_decision_factorial_20261113/live/summary.json": "5e9cfe15a5c34e307f557a863f955c9cd2c663a5baf9621b60afe11d99457aa4",
+    "plant_scientific_trial_20261118/live/summary.json": "95e927723675ff25c6364bb8b76274b0e00051744fae1efac813fdeab7d0a6a2",
+    "randomized_benchmark_factorial_20261119/unattempted_reviews/summary.json": "3e1c1ad4136bf1dcc69e39b263e5cb2a284b2cc5e21f56b0ba4c3c841f027739",
+    "admissions_workflow_policy_20261119/live/summary.json": "f371c83e2cff47dd1037bee13cdd2dee8f60cc14257e330a4750a69b8fe14422",
+    "nhefs_open_estimand_20261119/live/summary.json": "93a7757593e6744b7088abb751f83588394a46a4ea7a002d91b51dc4f8d30ddd",
+    "saved_scientific_error_replay_20261119/results.json": "85d060716f5afde08a79bbd825b65d538a70d9d04804c232d221faa0c8c4c1df",
+    "verified_repair_policy_20261119/results.json": "b7ee5be5c20a8809534087bcac85673816928b455dc76e14d61a38c2a601186a",
+    "external_inputs/meta-regression_study_data_heterogeneity_in_replication_projects.csv": "56959d2f80fd2626b4ddb143481721df1233d6acb15e2d2882887a31ebe94088",
+    "external_inputs/meta-regression_replication_success_data_heterogeneity_in_replication_projects.csv": "79c04df9462c75239bb9b35dc0701a5822a2309ebf1d5c96b5c89edfd93dee2f",
+    "study_decision_factorial_20261113/live/candidates/F/response.json": "00009657788cda055200544924a5eae614802fe7e99cda955906b907ac3fa665",
+    "study_decision_factorial_20261113/live/candidates/mini/response.json": "2cbd4ecb87d85f556b0a47a3365a15f89c926ea75b598d5f45081ac06d8e7a06",
+    "randomized_benchmark_factorial_20261119/live/summary.json": "8af3f44ea8c8f574f617b1f3f99c3319055e77125255f262a1093d869e3f3b8c",
+    "randomized_benchmark_factorial_20261119/nswre74_treated.txt": "e7b742fe0ff07a0f45e129b4ff108bb9611cd83d53604732c48a8a0a3e20eda3",
+    "randomized_benchmark_factorial_20261119/nswre74_control.txt": "a1364cea459d953dc691a667d99194b4ad335d6d550354fe23a5d2dc58d729b5",
+    "randomized_benchmark_factorial_20261119/psid_controls.txt": "73ffcdd8feb7f965f8e1de9bfdb80a095542c7a95ce7f56b2e2b2a9716e858cc",
+    "randomized_benchmark_factorial_20261119/cps_controls.txt": "dce640066f8bcdf447864b158b2cb0390bd3f8d6cbe3a27576a06926477d51f8"
+  },
+  "new_model_requests": 0
+}

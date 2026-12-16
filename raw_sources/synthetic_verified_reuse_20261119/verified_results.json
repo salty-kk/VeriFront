@@ -1,0 +1,83 @@
+{
+  "independent": {
+    "basque": {
+      "cases": 24,
+      "max_abs_path_delta": 9.772183062750628e-13,
+      "max_abs_weight_delta": 2.115370378863446e-12
+    },
+    "california": {
+      "cases": 57,
+      "max_abs_path_delta": 1.7480772385169985e-10,
+      "max_abs_weight_delta": 8.051531663610945e-12
+    }
+  },
+  "cost": {
+    "basque": {
+      "solves": {
+        "active_only": 15,
+        "certificate": 7,
+        "exact_cache": 26,
+        "full": 26
+      },
+      "elapsed_ms_medians": {
+        "active_only": 0.5,
+        "certificate": 0.37499999999995,
+        "exact_cache": 1.0,
+        "full": 0.75
+      },
+      "paired_ms_saved_vs_active_only": {
+        "median": 0.125,
+        "q1": -0.0,
+        "q3": 0.25,
+        "positive_blocks": 12,
+        "total_blocks": 20
+      }
+    },
+    "california": {
+      "solves": {
+        "active_only": 32,
+        "certificate": 22,
+        "exact_cache": 59,
+        "full": 59
+      },
+      "elapsed_ms_medians": {
+        "active_only": 2.75,
+        "certificate": 2.375,
+        "exact_cache": 6.9999999999999005,
+        "full": 6.25
+      },
+      "paired_ms_saved_vs_active_only": {
+        "median": 0.375,
+        "q1": 0.25,
+        "q3": 0.53125,
+        "positive_blocks": 19,
+        "total_blocks": 20
+      }
+    },
+    "combined": {
+      "solves": {
+        "active_only": 47,
+        "certificate": 29,
+        "exact_cache": 85,
+        "full": 85
+      },
+      "elapsed_ms_medians": {
+        "active_only": 3.37499999999985,
+        "certificate": 2.7499999999999,
+        "exact_cache": 7.9999999999999,
+        "full": 7.125
+      },
+      "paired_ms_saved_vs_active_only": {
+        "median": 0.625,
+        "q1": 0.375,
+        "q3": 0.75,
+        "positive_blocks": 18,
+        "total_blocks": 20
+      }
+    }
+  },
+  "frozen_estimator_max_abs_difference": {
+    "weights": 3.9108577487567694e-12,
+    "annual_paths": 9.993073035730049e-11
+  }
+}
